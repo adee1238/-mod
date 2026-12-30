@@ -16,6 +16,8 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
@@ -42,7 +44,13 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
             Block.box(5.0, 0.0, 5.0, 11.0, 15.0, 11.0),  // 3 瓶
             Block.box(2.5, 0.0, 2.5, 13.5, 2.5, 13.5),   // 4 碟
             Block.box(3.0, 0.0, 5.0, 14.0, 10.0, 11.0),  // 5 壶
-            Block.box(4.0, 0.0, 5.0, 12.0, 12.0, 11.0)   // 6 罐
+            Block.box(4.0, 0.0, 5.0, 12.0, 12.0, 11.0),  // 6 罐
+            Block.box(3.0, 0.0, 3.0, 13.0, 9.5, 13.0),   // 7 盒
+            Block.box(2.0, 0.0, 4.0, 14.0, 6.0, 12.0),   // 8 枕
+            Block.box(2.5, 0.0, 2.5, 13.5, 15.0, 13.5),  // 9 尊
+            Block.box(2.0, 0.0, 3.5, 14.0, 10.5, 12.5),  // 10 香炉
+            Block.box(3.0, 0.0, 3.0, 13.0, 14.0, 13.0),  // 11 灯
+            Block.box(2.0, 0.0, 2.0, 14.0, 12.0, 14.0)   // 12 缸
     };
     private final int shape;
 
@@ -64,7 +72,22 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     @Nullable
     @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
-        return isVase() ? new FlowerVaseBlockEntity(pos, state) : null;
+        if (isVase()) {
+            return new FlowerVaseBlockEntity(pos, state);
+        }
+        if (shape == PorcelainType.SHAPE_CENSER) {
+            return new CenserBlockEntity(pos, state);
+        }
+        return null;
+    }
+
+    @Nullable
+    @Override
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+        if (shape == PorcelainType.SHAPE_CENSER && level.isClientSide && type == ModBlocks.PLACED_CENSER_BE.get()) {
+            return (lvl, pos, st, be) -> CenserBlockEntity.clientTick(lvl, pos, st, (CenserBlockEntity) be);
+        }
+        return null;
     }
 
     @Override

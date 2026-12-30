@@ -62,6 +62,24 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.JAR_MOLD.get());
                         output.accept(ModItems.WET_JAR_BLANK.get());
                         output.accept(ModItems.PORCELAIN_JAR.get());
+                        output.accept(ModItems.BOX_MOLD.get());
+                        output.accept(ModItems.WET_BOX_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_BOX.get());
+                        output.accept(ModItems.PILLOW_MOLD.get());
+                        output.accept(ModItems.WET_PILLOW_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_PILLOW.get());
+                        output.accept(ModItems.ZUN_MOLD.get());
+                        output.accept(ModItems.WET_ZUN_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_ZUN.get());
+                        output.accept(ModItems.CENSER_MOLD.get());
+                        output.accept(ModItems.WET_CENSER_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_CENSER.get());
+                        output.accept(ModItems.LAMP_MOLD.get());
+                        output.accept(ModItems.WET_LAMP_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_LAMP.get());
+                        output.accept(ModItems.VAT_MOLD.get());
+                        output.accept(ModItems.WET_VAT_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_VAT.get());
                         for (ClayKind kind : ClayKind.values()) {
                             ItemStack sample = new ItemStack(ModItems.WET_BOWL_BLANK.get());
                             sample.set(ModComponents.CLAY_KIND.get(), kind.getId());

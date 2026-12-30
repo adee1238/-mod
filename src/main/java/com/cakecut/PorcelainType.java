@@ -22,9 +22,15 @@ public enum PorcelainType {
     public static final int SHAPE_DISH = 4;
     public static final int SHAPE_TEAPOT = 5;
     public static final int SHAPE_JAR = 6;
-    public static final String[] SHAPE_IDS = {"plate", "bowl", "cup", "vase", "dish", "teapot", "jar"};
-    public static final String[] SHAPE_ZH = {"瓷盘", "瓷碗", "瓷杯", "瓷瓶", "瓷碟", "瓷壶", "瓷罐"};
-    public static final String[] SHAPE_EN = {"Plate", "Bowl", "Cup", "Vase", "Dish", "Teapot", "Jar"};
+    public static final int SHAPE_BOX = 7;
+    public static final int SHAPE_PILLOW = 8;
+    public static final int SHAPE_ZUN = 9;
+    public static final int SHAPE_CENSER = 10;
+    public static final int SHAPE_LAMP = 11;
+    public static final int SHAPE_VAT = 12;
+    public static final String[] SHAPE_IDS = {"plate", "bowl", "cup", "vase", "dish", "teapot", "jar", "box", "pillow", "zun", "censer", "lamp", "vat"};
+    public static final String[] SHAPE_ZH = {"瓷盘", "瓷碗", "瓷杯", "瓷瓶", "瓷碟", "瓷壶", "瓷罐", "瓷盒", "瓷枕", "瓷尊", "瓷香炉", "瓷灯", "瓷缸"};
+    public static final String[] SHAPE_EN = {"Plate", "Bowl", "Cup", "Vase", "Dish", "Teapot", "Jar", "Box", "Pillow", "Zun", "Censer", "Lamp", "Vat"};
 
     private final String id;
     private final String zh;

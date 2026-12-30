@@ -113,6 +113,54 @@ public final class ModItems {
     public static final DeferredItem<WoodPlaceableItem> PORCELAIN_JAR = ITEMS.register("porcelain_jar",
             () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_JAR.get()));
 
+    /** ---- 新器型：瓷盒（带盖粉盒/盖盒） ---- */
+    public static final DeferredItem<Item> BOX_MOLD = ITEMS.register("box_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_BOX_BLANK = ITEMS.register("wet_box_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_BOX = ITEMS.register("porcelain_box",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_BOX.get()));
+
+    /** ---- 新器型：瓷枕 ---- */
+    public static final DeferredItem<Item> PILLOW_MOLD = ITEMS.register("pillow_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_PILLOW_BLANK = ITEMS.register("wet_pillow_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_PILLOW = ITEMS.register("porcelain_pillow",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_PILLOW.get()));
+
+    /** ---- 新器型：瓷尊（敞口高脚尊） ---- */
+    public static final DeferredItem<Item> ZUN_MOLD = ITEMS.register("zun_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_ZUN_BLANK = ITEMS.register("wet_zun_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_ZUN = ITEMS.register("porcelain_zun",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_ZUN.get()));
+
+    /** ---- 新器型：瓷香炉（双耳三足，摆着会冒香烟） ---- */
+    public static final DeferredItem<Item> CENSER_MOLD = ITEMS.register("censer_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_CENSER_BLANK = ITEMS.register("wet_censer_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_CENSER = ITEMS.register("porcelain_censer",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_CENSER.get()));
+
+    /** ---- 新器型：瓷灯（摆在木板上会照明） ---- */
+    public static final DeferredItem<Item> LAMP_MOLD = ITEMS.register("lamp_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_LAMP_BLANK = ITEMS.register("wet_lamp_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_LAMP = ITEMS.register("porcelain_lamp",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_LAMP.get()));
+
+    /** ---- 新器型：瓷缸（敞口大缸） ---- */
+    public static final DeferredItem<Item> VAT_MOLD = ITEMS.register("vat_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_VAT_BLANK = ITEMS.register("wet_vat_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_VAT = ITEMS.register("porcelain_vat",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_VAT.get()));
+
     /** 瓷盘装食物：原版食物放到瓷盘上，吃完返还空瓷盘 */
     public static final DeferredItem<Item> PORCELAIN_PLATE_FOOD = ITEMS.register("porcelain_plate_food",
             () -> new PlateWithFoodItem(new Item.Properties().stacksTo(1)));
@@ -152,7 +200,7 @@ public final class ModItems {
         }
     }
 
-    /** ---- 古代彩瓷：12 瓷种 × 7 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
+    /** ---- 古代彩瓷：12 瓷种 × 13 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
     public static final EnumMap<PorcelainType, DeferredItem<Item>> SHARDS = new EnumMap<>(PorcelainType.class);
     public static final EnumMap<PorcelainType, DeferredItem<Item>> GLAZES = new EnumMap<>(PorcelainType.class);
     public static final List<EnumMap<PorcelainType, DeferredItem<Item>>> COLORED = new ArrayList<>();

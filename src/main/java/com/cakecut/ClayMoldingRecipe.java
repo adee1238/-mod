@@ -25,6 +25,12 @@ public class ClayMoldingRecipe extends CustomRecipe {
         if (mold.is(ModItems.DISH_MOLD.get())) return new ItemStack(ModItems.WET_DISH_BLANK.get());
         if (mold.is(ModItems.TEAPOT_MOLD.get())) return new ItemStack(ModItems.WET_TEAPOT_BLANK.get());
         if (mold.is(ModItems.JAR_MOLD.get())) return new ItemStack(ModItems.WET_JAR_BLANK.get());
+        if (mold.is(ModItems.BOX_MOLD.get())) return new ItemStack(ModItems.WET_BOX_BLANK.get());
+        if (mold.is(ModItems.PILLOW_MOLD.get())) return new ItemStack(ModItems.WET_PILLOW_BLANK.get());
+        if (mold.is(ModItems.ZUN_MOLD.get())) return new ItemStack(ModItems.WET_ZUN_BLANK.get());
+        if (mold.is(ModItems.CENSER_MOLD.get())) return new ItemStack(ModItems.WET_CENSER_BLANK.get());
+        if (mold.is(ModItems.LAMP_MOLD.get())) return new ItemStack(ModItems.WET_LAMP_BLANK.get());
+        if (mold.is(ModItems.VAT_MOLD.get())) return new ItemStack(ModItems.WET_VAT_BLANK.get());
         return ItemStack.EMPTY;
     }
 

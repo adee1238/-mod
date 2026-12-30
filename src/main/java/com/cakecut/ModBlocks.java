@@ -93,12 +93,63 @@ public final class ModBlocks {
                     Block.box(4.0, 0.0, 5.0, 12.0, 12.0, 11.0),
                     () -> ModItems.PORCELAIN_JAR.get()));
 
+    /** 摆在木板上的白瓷盒 / 白瓷枕 / 白瓷尊 / 白瓷香炉 / 白瓷灯 / 白瓷缸 */
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_BOX = BLOCKS.register(
+            "placed_porcelain_box",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(3.0, 0.0, 3.0, 13.0, 9.5, 13.0),
+                    () -> ModItems.PORCELAIN_BOX.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_PILLOW = BLOCKS.register(
+            "placed_porcelain_pillow",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.0, 0.0, 4.0, 14.0, 6.0, 12.0),
+                    () -> ModItems.PORCELAIN_PILLOW.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_ZUN = BLOCKS.register(
+            "placed_porcelain_zun",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.5, 0.0, 2.5, 13.5, 15.0, 13.5),
+                    () -> ModItems.PORCELAIN_ZUN.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_CENSER = BLOCKS.register(
+            "placed_porcelain_censer",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.0, 0.0, 3.5, 14.0, 10.5, 12.5),
+                    () -> ModItems.PORCELAIN_CENSER.get(), true));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_LAMP = BLOCKS.register(
+            "placed_porcelain_lamp",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F)
+                            .lightLevel(state -> 14),
+                    Block.box(3.0, 0.0, 3.0, 13.0, 14.0, 13.0),
+                    () -> ModItems.PORCELAIN_LAMP.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_VAT = BLOCKS.register(
+            "placed_porcelain_vat",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.0, 0.0, 2.0, 14.0, 12.0, 14.0),
+                    () -> ModItems.PORCELAIN_VAT.get()));
+
     /** 白瓷瓶和彩瓷瓶共用同一种方块实体类型（记录插在瓶里的花） */
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FlowerVaseBlockEntity>> PLACED_VASE_BE =
             BLOCK_ENTITIES.register("placed_porcelain_vase",
                     () -> BlockEntityType.Builder.of(FlowerVaseBlockEntity::new,
                             PLACED_PORCELAIN_VASE.get(),
                             ModBlocks.coloredPlaced(PorcelainType.SHAPE_VASE).get()).build(null));
+
+    /** 白瓷香炉和彩瓷香炉共用同一种方块实体类型（客户端持续冒香烟粒子） */
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CenserBlockEntity>> PLACED_CENSER_BE =
+            BLOCK_ENTITIES.register("placed_censer",
+                    () -> BlockEntityType.Builder.of(CenserBlockEntity::new,
+                            PLACED_PORCELAIN_CENSER.get(),
+                            ModBlocks.coloredPlaced(PorcelainType.SHAPE_CENSER).get()).build(null));
 
     /** 摆在木板上的瓷杯（水 / 牛奶）和瓷碗装食物（装饰方块） */
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_CUP_WATER = BLOCKS.register(
@@ -199,8 +250,13 @@ public final class ModBlocks {
         for (int shape = 0; shape < PorcelainType.SHAPE_IDS.length; shape++) {
             final int sh = shape;
             COLORED_PLACED.add(BLOCKS.register("colored_placed_" + PorcelainType.SHAPE_IDS[sh],
-                    () -> new ColoredPlacedPorcelainBlock(
-                            BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F), sh)));
+                    () -> {
+                        BlockBehaviour.Properties props = BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F);
+                        if (sh == PorcelainType.SHAPE_LAMP) {
+                            props.lightLevel(state -> 14);
+                        }
+                        return new ColoredPlacedPorcelainBlock(props, sh);
+                    }));
         }
     }
 
