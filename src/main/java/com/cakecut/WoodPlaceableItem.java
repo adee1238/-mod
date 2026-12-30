@@ -79,5 +79,9 @@ public class WoodPlaceableItem extends Item {
         if (placedBlock.get() instanceof PlacedPorcelainVaseBlock) {
             tooltip.add(Component.translatable("tooltip.cakecut.vase_flower").withStyle(ChatFormatting.GRAY));
         }
+        if (placedBlock.get() instanceof PlacedPorcelainBlock porcelain && porcelain.getContainerSlots() > 0) {
+            tooltip.add(Component.translatable("tooltip.cakecut.container_slots", porcelain.getContainerSlots())
+                    .withStyle(ChatFormatting.GRAY));
+        }
     }
 }

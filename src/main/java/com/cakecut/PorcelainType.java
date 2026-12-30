@@ -63,6 +63,22 @@ public enum PorcelainType {
     public static boolean isStarterShape(int shape) {
         return shape == SHAPE_PLATE || shape == SHAPE_BOWL || shape == SHAPE_CUP || shape == SHAPE_VASE;
     }
+
+    /** 可储物的瓷器容量：瓷盒 9 格、瓷罐 18 格、瓷缸 27 格 */
+    public static final int CONTAINER_SLOTS_BOX = 9;
+    public static final int CONTAINER_SLOTS_JAR = 18;
+    public static final int CONTAINER_SLOTS_VAT = 27;
+
+    public static boolean isContainerShape(int shape) {
+        return containerSlots(shape) > 0;
+    }
+
+    public static int containerSlots(int shape) {
+        if (shape == SHAPE_BOX) return CONTAINER_SLOTS_BOX;
+        if (shape == SHAPE_JAR) return CONTAINER_SLOTS_JAR;
+        if (shape == SHAPE_VAT) return CONTAINER_SLOTS_VAT;
+        return 0;
+    }
     public String glazeId() { return id + "_glaze"; }
 
     public static PorcelainType byIndex(int i) {

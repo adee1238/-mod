@@ -1,12 +1,15 @@
 package com.cakecut;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -67,8 +70,16 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         registerDefaultState(stateDefinition.any().setValue(TYPE, 0));
     }
 
+    public int getShape() {
+        return shape;
+    }
+
     private boolean isVase() {
         return shape == PorcelainType.SHAPE_VASE;
+    }
+
+    private boolean isContainer() {
+        return PorcelainType.isContainerShape(shape);
     }
 
     @Override
@@ -79,6 +90,9 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     @Nullable
     @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
+        if (isContainer()) {
+            return new PorcelainContainerBlockEntity(pos, state);
+        }
         if (isVase()) {
             return new FlowerVaseBlockEntity(pos, state);
         }
@@ -119,16 +133,16 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     protected List<ItemStack> getDrops(BlockState state, LootParams.Builder params) {
         PorcelainType type = PorcelainType.byIndex(state.getValue(TYPE));
         Item item = ModItems.coloredItem(type, shape).get();
-        if (isVase()) {
-            List<ItemStack> drops = new ArrayList<>();
-            drops.add(new ItemStack(item));
-            BlockEntity be = params.getOptionalParameter(LootContextParams.BLOCK_ENTITY);
-            if (be instanceof FlowerVaseBlockEntity vase && !vase.getFlower().isEmpty()) {
-                drops.add(vase.getFlower().copy());
-            }
-            return drops;
+        List<ItemStack> drops = new ArrayList<>();
+        drops.add(new ItemStack(item));
+        BlockEntity be = params.getOptionalParameter(LootContextParams.BLOCK_ENTITY);
+        if (isVase() && be instanceof FlowerVaseBlockEntity vase && !vase.getFlower().isEmpty()) {
+            drops.add(vase.getFlower().copy());
         }
-        return List.of(new ItemStack(item));
+        if (isContainer() && be instanceof PorcelainContainerBlockEntity container) {
+            container.addContentsToDrops(drops);
+        }
+        return drops;
     }
 
     /** 服务端用：确保彩瓷瓶有方块实体（兼容旧存档里没有方块实体的彩瓷瓶） */
@@ -169,6 +183,18 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
 
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+        if (isContainer()) {
+            if (level.isClientSide()) {
+                return InteractionResult.SUCCESS;
+            }
+            PorcelainContainerBlockEntity be = PorcelainContainerBlockEntity.getOrCreate(level, pos, state);
+            if (be != null && player instanceof ServerPlayer serverPlayer) {
+                serverPlayer.openMenu(new SimpleMenuProvider(
+                        (id, inv, p) -> new PorcelainContainerMenu(id, inv, be, be.getContainerSize()),
+                        Component.translatable(PorcelainContainerBlockEntity.titleKey(state))), pos);
+            }
+            return InteractionResult.CONSUME;
+        }
         if (!isVase()) {
             return InteractionResult.PASS;
         }

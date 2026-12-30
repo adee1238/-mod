@@ -68,5 +68,9 @@ public class ColoredPorcelainItem extends Item {
         if (shape == PorcelainType.SHAPE_VASE) {
             tooltip.add(Component.translatable("tooltip.cakecut.vase_flower").withStyle(ChatFormatting.GRAY));
         }
+        if (PorcelainType.isContainerShape(shape)) {
+            tooltip.add(Component.translatable("tooltip.cakecut.container_slots", PorcelainType.containerSlots(shape))
+                    .withStyle(ChatFormatting.GRAY));
+        }
     }
 }

@@ -738,5 +738,9 @@
   "tooltip.cakecut.broken_porcelain_target": "研究解锁：%s",
   "gui.cakecut.kiln.locked": "配方未解锁：需先在研究台研究对应破损瓷器",
   "gui.cakecut.ancient_kiln.status_locked": "配方未解锁",
-  "gui.cakecut.ancient_kiln.locked": "需先在研究台研究对应破损瓷器"
+  "gui.cakecut.ancient_kiln.locked": "需先在研究台研究对应破损瓷器",
+  "container.cakecut.porcelain_box": "瓷盒",
+  "container.cakecut.porcelain_jar": "瓷罐",
+  "container.cakecut.porcelain_vat": "瓷缸",
+  "tooltip.cakecut.container_slots": "储物空间：%s 格（摆到木板上右键打开）"
 }

@@ -17,6 +17,7 @@ public class ClientSetup {
         event.register(ModMenus.KILN.get(), KilnScreen::new);
         event.register(ModMenus.ANCIENT_KILN.get(), AncientKilnScreen::new);
         event.register(ModMenus.RESEARCH_TABLE.get(), ResearchTableScreen::new);
+        event.register(ModMenus.PORCELAIN_CONTAINER.get(), PorcelainContainerScreen::new);
     }
 
     @SubscribeEvent

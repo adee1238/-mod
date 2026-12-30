@@ -738,5 +738,9 @@
   "tooltip.cakecut.broken_porcelain_target": "Researches into: %s",
   "gui.cakecut.kiln.locked": "Recipe locked: research matching broken porcelain first",
   "gui.cakecut.ancient_kiln.status_locked": "Recipe locked",
-  "gui.cakecut.ancient_kiln.locked": "Research matching broken porcelain first"
+  "gui.cakecut.ancient_kiln.locked": "Research matching broken porcelain first",
+  "container.cakecut.porcelain_box": "Porcelain Box",
+  "container.cakecut.porcelain_jar": "Porcelain Jar",
+  "container.cakecut.porcelain_vat": "Porcelain Vat",
+  "tooltip.cakecut.container_slots": "Storage: %s slots (place on wood, right-click to open)"
 }

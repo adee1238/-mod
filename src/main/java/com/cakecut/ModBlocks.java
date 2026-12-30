@@ -91,7 +91,7 @@ public final class ModBlocks {
             () -> new PlacedPorcelainBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
                     Block.box(4.0, 0.0, 5.0, 12.0, 12.0, 11.0),
-                    () -> ModItems.PORCELAIN_JAR.get()));
+                    () -> ModItems.PORCELAIN_JAR.get(), PorcelainType.CONTAINER_SLOTS_JAR));
 
     /** 摆在木板上的白瓷盒 / 白瓷枕 / 白瓷尊 / 白瓷香炉 / 白瓷灯 / 白瓷缸 */
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_BOX = BLOCKS.register(
@@ -99,7 +99,7 @@ public final class ModBlocks {
             () -> new PlacedPorcelainBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
                     Block.box(3.0, 0.0, 3.0, 13.0, 9.5, 13.0),
-                    () -> ModItems.PORCELAIN_BOX.get()));
+                    () -> ModItems.PORCELAIN_BOX.get(), PorcelainType.CONTAINER_SLOTS_BOX));
 
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_PILLOW = BLOCKS.register(
             "placed_porcelain_pillow",
@@ -135,7 +135,7 @@ public final class ModBlocks {
             () -> new PlacedPorcelainBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
                     Block.box(2.0, 0.0, 2.0, 14.0, 12.0, 14.0),
-                    () -> ModItems.PORCELAIN_VAT.get()));
+                    () -> ModItems.PORCELAIN_VAT.get(), PorcelainType.CONTAINER_SLOTS_VAT));
 
     /** 摆在木板上的扩展白瓷：瓷花盆 / 瓷勺 / 笔筒 / 水注 / 瓷绣墩 / 筷枕 / 砚台 */
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_FLOWER_POT = BLOCKS.register(
@@ -200,6 +200,17 @@ public final class ModBlocks {
                     () -> BlockEntityType.Builder.of(CenserBlockEntity::new,
                             PLACED_PORCELAIN_CENSER.get(),
                             ModBlocks.coloredPlaced(PorcelainType.SHAPE_CENSER).get()).build(null));
+
+    /** 可储物的瓷器：瓷盒 / 瓷罐 / 瓷缸，白瓷和彩瓷共用同一套方块实体与界面 */
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PorcelainContainerBlockEntity>> PORCELAIN_CONTAINER_BE =
+            BLOCK_ENTITIES.register("porcelain_container",
+                    () -> BlockEntityType.Builder.of(PorcelainContainerBlockEntity::new,
+                            PLACED_PORCELAIN_BOX.get(),
+                            PLACED_PORCELAIN_JAR.get(),
+                            PLACED_PORCELAIN_VAT.get(),
+                            ModBlocks.coloredPlaced(PorcelainType.SHAPE_BOX).get(),
+                            ModBlocks.coloredPlaced(PorcelainType.SHAPE_JAR).get(),
+                            ModBlocks.coloredPlaced(PorcelainType.SHAPE_VAT).get()).build(null));
 
     /** 摆在木板上的瓷杯（水 / 牛奶）和瓷碗装食物（装饰方块） */
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_CUP_WATER = BLOCKS.register(
