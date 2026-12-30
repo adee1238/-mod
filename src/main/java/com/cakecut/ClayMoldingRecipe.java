@@ -22,6 +22,9 @@ public class ClayMoldingRecipe extends CustomRecipe {
         if (mold.is(ModItems.BOWL_MOLD.get())) return new ItemStack(ModItems.WET_BOWL_BLANK.get());
         if (mold.is(ModItems.CUP_MOLD.get())) return new ItemStack(ModItems.WET_CUP_BLANK.get());
         if (mold.is(ModItems.VASE_MOLD.get())) return new ItemStack(ModItems.WET_VASE_BLANK.get());
+        if (mold.is(ModItems.DISH_MOLD.get())) return new ItemStack(ModItems.WET_DISH_BLANK.get());
+        if (mold.is(ModItems.TEAPOT_MOLD.get())) return new ItemStack(ModItems.WET_TEAPOT_BLANK.get());
+        if (mold.is(ModItems.JAR_MOLD.get())) return new ItemStack(ModItems.WET_JAR_BLANK.get());
         return ItemStack.EMPTY;
     }
 

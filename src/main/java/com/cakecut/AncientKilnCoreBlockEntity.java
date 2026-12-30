@@ -51,6 +51,9 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         if (blank.is(ModItems.WET_BOWL_BLANK.get())) return PorcelainType.SHAPE_BOWL;
         if (blank.is(ModItems.WET_CUP_BLANK.get())) return PorcelainType.SHAPE_CUP;
         if (blank.is(ModItems.WET_VASE_BLANK.get())) return PorcelainType.SHAPE_VASE;
+        if (blank.is(ModItems.WET_DISH_BLANK.get())) return PorcelainType.SHAPE_DISH;
+        if (blank.is(ModItems.WET_TEAPOT_BLANK.get())) return PorcelainType.SHAPE_TEAPOT;
+        if (blank.is(ModItems.WET_JAR_BLANK.get())) return PorcelainType.SHAPE_JAR;
         return PorcelainType.SHAPE_PLATE;
     }
 

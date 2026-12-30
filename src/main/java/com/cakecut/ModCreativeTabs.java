@@ -52,6 +52,16 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.VASE_MOLD.get());
                         output.accept(ModItems.WET_VASE_BLANK.get());
                         output.accept(ModItems.PORCELAIN_VASE.get());
+                        output.accept(ModItems.DISH_MOLD.get());
+                        output.accept(ModItems.WET_DISH_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_DISH.get());
+                        output.accept(ModItems.TEAPOT_MOLD.get());
+                        output.accept(ModItems.WET_TEAPOT_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_TEAPOT.get());
+                        output.accept(ModItems.PORCELAIN_TEAPOT_WATER.get());
+                        output.accept(ModItems.JAR_MOLD.get());
+                        output.accept(ModItems.WET_JAR_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_JAR.get());
                         for (ClayKind kind : ClayKind.values()) {
                             ItemStack sample = new ItemStack(ModItems.WET_BOWL_BLANK.get());
                             sample.set(ModComponents.CLAY_KIND.get(), kind.getId());

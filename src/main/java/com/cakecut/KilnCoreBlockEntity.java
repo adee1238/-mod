@@ -45,7 +45,10 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         return stack.is(ModItems.WET_PLATE_BLANK.get())
                 || stack.is(ModItems.WET_BOWL_BLANK.get())
                 || stack.is(ModItems.WET_CUP_BLANK.get())
-                || stack.is(ModItems.WET_VASE_BLANK.get());
+                || stack.is(ModItems.WET_VASE_BLANK.get())
+                || stack.is(ModItems.WET_DISH_BLANK.get())
+                || stack.is(ModItems.WET_TEAPOT_BLANK.get())
+                || stack.is(ModItems.WET_JAR_BLANK.get());
     }
 
     /** 湿坯烧好后对应的白瓷成品 */
@@ -53,6 +56,9 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         if (blank.is(ModItems.WET_BOWL_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_BOWL.get());
         if (blank.is(ModItems.WET_CUP_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_CUP.get());
         if (blank.is(ModItems.WET_VASE_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_VASE.get());
+        if (blank.is(ModItems.WET_DISH_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_DISH.get());
+        if (blank.is(ModItems.WET_TEAPOT_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_TEAPOT.get());
+        if (blank.is(ModItems.WET_JAR_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_JAR.get());
         return new ItemStack(ModItems.CERAMIC_PLATE.get());
     }
 

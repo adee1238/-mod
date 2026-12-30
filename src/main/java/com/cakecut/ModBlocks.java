@@ -71,9 +71,34 @@ public final class ModBlocks {
             () -> new PlacedPorcelainVaseBlock(
                     BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F)));
 
+    /** 摆在木板上的白瓷碟 / 白瓷壶 / 白瓷罐（装饰方块） */
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_DISH = BLOCKS.register(
+            "placed_porcelain_dish",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.5, 0.0, 2.5, 13.5, 2.5, 13.5),
+                    () -> ModItems.PORCELAIN_DISH.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_TEAPOT = BLOCKS.register(
+            "placed_porcelain_teapot",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(3.0, 0.0, 5.0, 14.0, 10.0, 11.0),
+                    () -> ModItems.PORCELAIN_TEAPOT.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_JAR = BLOCKS.register(
+            "placed_porcelain_jar",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(4.0, 0.0, 5.0, 12.0, 12.0, 11.0),
+                    () -> ModItems.PORCELAIN_JAR.get()));
+
+    /** 白瓷瓶和彩瓷瓶共用同一种方块实体类型（记录插在瓶里的花） */
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FlowerVaseBlockEntity>> PLACED_VASE_BE =
             BLOCK_ENTITIES.register("placed_porcelain_vase",
-                    () -> BlockEntityType.Builder.of(FlowerVaseBlockEntity::new, PLACED_PORCELAIN_VASE.get()).build(null));
+                    () -> BlockEntityType.Builder.of(FlowerVaseBlockEntity::new,
+                            PLACED_PORCELAIN_VASE.get(),
+                            ModBlocks.coloredPlaced(PorcelainType.SHAPE_VASE).get()).build(null));
 
     /** 摆在木板上的瓷杯（水 / 牛奶）和瓷碗装食物（装饰方块） */
     public static final DeferredBlock<PlacedPorcelainBlock> PLACED_CUP_WATER = BLOCKS.register(
@@ -168,8 +193,8 @@ public final class ModBlocks {
         return RAW_CLAY.get(kind);
     }
 
-    /** ---- 彩瓷摆放方块：盘/碗/杯/瓶各一个，用 type 区分 12 瓷种 ---- */
-    public static final List<DeferredBlock<ColoredPlacedPorcelainBlock>> COLORED_PLACED = new ArrayList<>();
+    /** ---- 彩瓷摆放方块：盘/碗/杯/瓶/碟/壶/罐各一个，用 type 区分 12 瓷种 ---- */
+    public static final List<DeferredBlock<? extends Block>> COLORED_PLACED = new ArrayList<>();
     static {
         for (int shape = 0; shape < PorcelainType.SHAPE_IDS.length; shape++) {
             final int sh = shape;
@@ -179,7 +204,7 @@ public final class ModBlocks {
         }
     }
 
-    public static DeferredBlock<ColoredPlacedPorcelainBlock> coloredPlaced(int shape) {
+    public static DeferredBlock<? extends Block> coloredPlaced(int shape) {
         return COLORED_PLACED.get(shape);
     }
 

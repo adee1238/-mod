@@ -79,6 +79,40 @@ public final class ModItems {
     public static final DeferredItem<WoodPlaceableItem> PORCELAIN_VASE = ITEMS.register("porcelain_vase",
             () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_VASE.get()));
 
+    /** ---- 新器型：瓷碟（小碟） ---- */
+    public static final DeferredItem<Item> DISH_MOLD = ITEMS.register("dish_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_DISH_BLANK = ITEMS.register("wet_dish_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_DISH = ITEMS.register("porcelain_dish",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_DISH.get()));
+
+    /** ---- 新器型：瓷壶（可装水倒水；彩瓷壶为装饰摆件） ---- */
+    public static final DeferredItem<Item> TEAPOT_MOLD = ITEMS.register("teapot_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_TEAPOT_BLANK = ITEMS.register("wet_teapot_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<PorcelainTeapotItem> PORCELAIN_TEAPOT = ITEMS.register("porcelain_teapot",
+            () -> new PorcelainTeapotItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_TEAPOT.get()));
+    public static final DeferredItem<Item> PORCELAIN_TEAPOT_WATER = ITEMS.register("porcelain_teapot_water",
+            () -> new Item(new Item.Properties().stacksTo(16)) {
+                @Override
+                public void appendHoverText(net.minecraft.world.item.ItemStack stack, net.minecraft.world.item.Item.TooltipContext context,
+                                            java.util.List<net.minecraft.network.chat.Component> tooltip,
+                                            net.minecraft.world.item.TooltipFlag flag) {
+                    tooltip.add(net.minecraft.network.chat.Component.translatable("tooltip.cakecut.porcelain_teapot_water")
+                            .withStyle(net.minecraft.ChatFormatting.GRAY));
+                }
+            });
+
+    /** ---- 新器型：瓷罐（带盖摆件） ---- */
+    public static final DeferredItem<Item> JAR_MOLD = ITEMS.register("jar_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_JAR_BLANK = ITEMS.register("wet_jar_blank",
+            () -> new WetBlankItem(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_JAR = ITEMS.register("porcelain_jar",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_JAR.get()));
+
     /** 瓷盘装食物：原版食物放到瓷盘上，吃完返还空瓷盘 */
     public static final DeferredItem<Item> PORCELAIN_PLATE_FOOD = ITEMS.register("porcelain_plate_food",
             () -> new PlateWithFoodItem(new Item.Properties().stacksTo(1)));
@@ -118,7 +152,7 @@ public final class ModItems {
         }
     }
 
-    /** ---- 古代彩瓷：12 瓷种 × 4 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
+    /** ---- 古代彩瓷：12 瓷种 × 7 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
     public static final EnumMap<PorcelainType, DeferredItem<Item>> SHARDS = new EnumMap<>(PorcelainType.class);
     public static final EnumMap<PorcelainType, DeferredItem<Item>> GLAZES = new EnumMap<>(PorcelainType.class);
     public static final List<EnumMap<PorcelainType, DeferredItem<Item>>> COLORED = new ArrayList<>();
