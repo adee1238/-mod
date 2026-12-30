@@ -34,6 +34,19 @@ public enum ClayKind {
             PorcelainType.CELADON,
             PorcelainType.RU,
             PorcelainType.JUN
+    )),
+    /** 河流/石岸/森林：青灰胎，适合厚釉青瓷、汝窑、哥窑和霁蓝 */
+    QINGHUI("qinghui", EnumSet.of(
+            PorcelainType.CELADON,
+            PorcelainType.RU,
+            PorcelainType.GE,
+            PorcelainType.JUN,
+            PorcelainType.JILAN
+    )),
+    /** 沙漠/沙滩：疏松偏黄的砂质土，适合低温铅釉和砂胎陶器（唐三彩、黄釉） */
+    HUANGSHA("huangsha", EnumSet.of(
+            PorcelainType.SANCAI,
+            PorcelainType.YELLOW_GLAZE
     ));
 
     /** 特殊泥料 + 契合釉料的次品率：0（不会烧坏） */

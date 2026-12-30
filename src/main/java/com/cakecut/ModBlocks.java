@@ -153,7 +153,7 @@ public final class ModBlocks {
         }
     }
 
-    /** ---- 特殊地形黏土块：高岭土（高山/丘陵）、红壤土（恶地/热带草原）、紫金土（沼泽/黑森林） ---- */
+    /** ---- 特殊地形黏土块：高岭土（高山/丘陵）、红壤土（恶地/热带草原）、紫金土（沼泽/黑森林）、青灰瓷土（河流/石岸/森林）、黄砂土（沙漠/沙滩） ---- */
     public static final Map<ClayKind, DeferredBlock<RawClayBlock>> RAW_CLAY = new EnumMap<>(ClayKind.class);
     static {
         for (ClayKind kind : ClayKind.values()) {

@@ -8,7 +8,7 @@ import net.minecraft.world.item.TooltipFlag;
 
 import java.util.List;
 
-/** 特殊黏土球（高岭土 / 红壤土 / 紫金土）：和模具捏成带泥料属性的湿坯 */
+/** 特殊黏土球（高岭土 / 红壤土 / 紫金土 / 青灰瓷土 / 黄砂土）：和模具捏成带泥料属性的湿坯 */
 public class ClayMaterialItem extends Item {
     private final ClayKind kind;
 

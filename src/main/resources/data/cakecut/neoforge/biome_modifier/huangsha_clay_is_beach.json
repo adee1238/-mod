@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_beach",
+  "features": [
+    "cakecut:huangsha_clay"
+  ],
+  "step": "local_modifications"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_forest",
+  "features": [
+    "cakecut:qinghui_clay"
+  ],
+  "step": "local_modifications"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cakecut:item/huangsha_clay_ball"
+  }
+}

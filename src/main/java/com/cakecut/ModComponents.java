@@ -20,7 +20,7 @@ public final class ModComponents {
                     .cacheEncoding()
                     .build());
 
-    /** 湿坯携带的泥料种类 id（kaolin / red / zijin）；没有该组件表示普通黏土 */
+    /** 湿坯携带的泥料种类 id（kaolin / red / zijin / qinghui / huangsha）；没有该组件表示普通黏土 */
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<String>> CLAY_KIND =
             DATA_COMPONENTS.register("clay_kind", () -> DataComponentType.<String>builder()
                     .persistent(Codec.STRING)

@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_swamp",
+  "biomes": "minecraft:swamp",
   "features": [
     "cakecut:zijin_clay"
   ],

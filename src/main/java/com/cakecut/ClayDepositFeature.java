@@ -15,7 +15,8 @@ import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfigur
 
 /**
  * 地表黏土矿床：把一小片地表土壤/石头/红沙/陶瓦替换成对应的特色黏土块。
- * 用于高岭土（高山/丘陵）、红壤土（恶地/热带草原）、紫金土（沼泽/黑森林）。
+ * 用于高岭土（高山/丘陵）、红壤土（恶地/热带草原）、紫金土（沼泽/黑森林）、
+ * 青灰瓷土（河流/石岸/森林）、黄砂土（沙漠/沙滩）。
  */
 public class ClayDepositFeature extends Feature<ClayDepositFeature.Config> {
     public record Config(BlockState block, int radius) implements FeatureConfiguration {
@@ -77,7 +78,14 @@ public class ClayDepositFeature extends Feature<ClayDepositFeature.Config> {
                 || state.is(Blocks.TALL_GRASS)
                 || state.is(Blocks.FERN)
                 || state.is(Blocks.LARGE_FERN)
-                || state.is(Blocks.DEAD_BUSH);
+                || state.is(Blocks.DEAD_BUSH)
+                // 河流/沼泽水面和河床水草：穿过水和海草，让矿斑落在河床上
+                || state.is(Blocks.WATER)
+                || state.is(Blocks.SEAGRASS)
+                || state.is(Blocks.TALL_SEAGRASS)
+                || state.is(Blocks.ICE)
+                // 森林树冠：穿过树叶，避免被树挡在树顶无法生成
+                || state.is(BlockTags.LEAVES);
     }
 
     private static boolean canReplace(BlockState state) {

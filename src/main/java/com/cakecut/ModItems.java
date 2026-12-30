@@ -106,7 +106,7 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> BELLOWS = ITEMS.register("bellows",
             () -> new BlockItem(ModBlocks.BELLOWS.get(), new Item.Properties()));
 
-    /** ---- 特殊地形泥料：高岭土 / 红壤土 / 紫金土 ---- */
+    /** ---- 特殊地形泥料：高岭土 / 红壤土 / 紫金土 / 青灰瓷土 / 黄砂土 ---- */
     public static final Map<ClayKind, DeferredItem<ClayMaterialItem>> CLAY_BALLS = new EnumMap<>(ClayKind.class);
     public static final Map<ClayKind, DeferredItem<ClayBlockItem>> CLAY_BLOCKS = new EnumMap<>(ClayKind.class);
     static {
