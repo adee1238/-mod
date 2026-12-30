@@ -4,6 +4,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
+import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
@@ -18,10 +19,12 @@ public class ClientSetup {
         event.register(ModMenus.ANCIENT_KILN.get(), AncientKilnScreen::new);
         event.register(ModMenus.RESEARCH_TABLE.get(), ResearchTableScreen::new);
         event.register(ModMenus.PORCELAIN_CONTAINER.get(), PorcelainContainerScreen::new);
+        event.register(ModMenus.PORCELAIN_CODEX.get(), PorcelainCodexScreen::new);
     }
 
     @SubscribeEvent
     public static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(ModEntities.SEAT.get(), NoopRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.PLACED_VASE_BE.get(), VaseBlockEntityRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.PLACED_BOWL_FOOD_BE.get(), FoodBowlBlockEntityRenderer::new);
         event.registerBlockEntityRenderer(ModBlocks.PLACED_PLATE_FOOD_BE.get(), FoodPlateBlockEntityRenderer::new);

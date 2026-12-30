@@ -66,7 +66,7 @@ public class PlacedPorcelainVaseBlock extends Block implements EntityBlock {
     @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         BlockState below = level.getBlockState(pos.below());
-        return below.is(BlockTags.PLANKS) || below.is(BlockTags.WOODEN_SLABS);
+        return PorcelainSupport.canSupport(below);
     }
 
     @Override
@@ -96,6 +96,24 @@ public class PlacedPorcelainVaseBlock extends Block implements EntityBlock {
         return block.defaultBlockState().is(BlockTags.SMALL_FLOWERS)
                 || block == Blocks.FERN
                 || block == Blocks.DEAD_BUSH;
+    }
+
+    /** 瓷花盆可以放的东西：小花、蕨、枯萎的灌木、树苗、仙人掌、竹子、蘑菇 */
+    public static boolean isPotPlant(ItemStack stack) {
+        if (!(stack.getItem() instanceof BlockItem blockItem)) {
+            return false;
+        }
+        Block block = blockItem.getBlock();
+        return block.defaultBlockState().is(BlockTags.SMALL_FLOWERS)
+                || block.defaultBlockState().is(BlockTags.SAPLINGS)
+                || block == Blocks.FERN
+                || block == Blocks.DEAD_BUSH
+                || block == Blocks.CACTUS
+                || block == Blocks.BAMBOO
+                || block == Blocks.RED_MUSHROOM
+                || block == Blocks.BROWN_MUSHROOM
+                || block == Blocks.CRIMSON_FUNGUS
+                || block == Blocks.WARPED_FUNGUS;
     }
 
     @Override

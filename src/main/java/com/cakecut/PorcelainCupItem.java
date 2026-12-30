@@ -7,6 +7,9 @@ import net.minecraft.tags.FluidTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.animal.Cow;
+import net.minecraft.world.entity.animal.goat.Goat;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemUtils;
@@ -55,5 +58,21 @@ public class PorcelainCupItem extends WoodPlaceableItem {
             return InteractionResultHolder.sidedSuccess(filled, level.isClientSide());
         }
         return InteractionResultHolder.pass(stack);
+    }
+
+    @Override
+    public InteractionResult interactLivingEntity(ItemStack stack, Player player, LivingEntity target, InteractionHand hand) {
+        boolean cow = target instanceof Cow cowEntity && !cowEntity.isBaby();
+        boolean goat = target instanceof Goat goatEntity && !goatEntity.isBaby();
+        if (!cow && !goat) {
+            return InteractionResult.PASS;
+        }
+        if (target.level().isClientSide()) {
+            return InteractionResult.SUCCESS;
+        }
+        player.playSound(cow ? SoundEvents.COW_MILK : SoundEvents.GOAT_MILK, 1.0F, 1.0F);
+        ItemStack filled = ItemUtils.createFilledResult(stack, player, new ItemStack(ModItems.PORCELAIN_CUP_MILK.get()));
+        player.setItemInHand(hand, filled);
+        return InteractionResult.CONSUME;
     }
 }

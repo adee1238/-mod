@@ -25,7 +25,7 @@ import java.util.function.Supplier;
 
 /**
  * 空瓷壶：既能摆到木板上，也能对着水源右键装满水，变成“满水瓷壶”。
- * 满水瓷壶和空瓷杯无序合成就能倒出一杯水，并返还空瓷壶。
+ * 满水瓷壶可以直接右键空瓷杯（桌上的或背包里的）倒出一杯水。
  */
 public class PorcelainTeapotItem extends WoodPlaceableItem {
     public PorcelainTeapotItem(Properties properties, Supplier<? extends Block> placedBlock) {

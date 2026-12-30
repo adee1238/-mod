@@ -5,7 +5,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.ItemInteractionResult;
@@ -24,6 +23,7 @@ import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParams;
 import net.minecraft.world.phys.BlockHitResult;
@@ -35,8 +35,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 摆在木板上的彩瓷（盘/碗/杯/瓶/碟/壶/罐），用 type=0..11 区分瓷种。
- * 其中彩瓷瓶和普通瓷瓶一样可以插花、取花，花记录在方块实体里。
+ * 摆在木板上的彩瓷（20 种器型），用 type=0..11 区分瓷种。
+ * 其中彩瓷瓶、彩瓷花盆可以插花/放花、取花，花记录在方块实体里；
+ * 彩瓷灯右键开关照明，彩瓷香炉右键开关香烟，彩瓷绣墩/瓷枕右键坐下。
  */
 public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     public static final IntegerProperty TYPE = IntegerProperty.create("type", 0, PorcelainType.values().length - 1);
@@ -78,8 +79,32 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         return shape == PorcelainType.SHAPE_VASE;
     }
 
+    private boolean isFlowerPot() {
+        return shape == PorcelainType.SHAPE_FLOWER_POT;
+    }
+
+    private boolean isFlowerHolder() {
+        return isVase() || isFlowerPot();
+    }
+
     private boolean isContainer() {
         return PorcelainType.isContainerShape(shape);
+    }
+
+    private boolean isLamp() {
+        return shape == PorcelainType.SHAPE_LAMP;
+    }
+
+    private boolean isCenser() {
+        return shape == PorcelainType.SHAPE_CENSER;
+    }
+
+    public boolean isSeatedShape() {
+        return shape == PorcelainType.SHAPE_PILLOW || shape == PorcelainType.SHAPE_GARDEN_STOOL;
+    }
+
+    private double seatSurface() {
+        return shape == PorcelainType.SHAPE_PILLOW ? 0.375 : 0.625;
     }
 
     @Override
@@ -93,10 +118,10 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         if (isContainer()) {
             return new PorcelainContainerBlockEntity(pos, state);
         }
-        if (isVase()) {
+        if (isFlowerHolder()) {
             return new FlowerVaseBlockEntity(pos, state);
         }
-        if (shape == PorcelainType.SHAPE_CENSER) {
+        if (isCenser()) {
             return new CenserBlockEntity(pos, state);
         }
         return null;
@@ -105,7 +130,7 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     @Nullable
     @Override
     public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
-        if (shape == PorcelainType.SHAPE_CENSER && level.isClientSide && type == ModBlocks.PLACED_CENSER_BE.get()) {
+        if (isCenser() && level.isClientSide && type == ModBlocks.PLACED_CENSER_BE.get()) {
             return (lvl, pos, st, be) -> CenserBlockEntity.clientTick(lvl, pos, st, (CenserBlockEntity) be);
         }
         return null;
@@ -119,7 +144,7 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
     @Override
     protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
         BlockState below = level.getBlockState(pos.below());
-        return below.is(BlockTags.PLANKS) || below.is(BlockTags.WOODEN_SLABS);
+        return PorcelainSupport.canSupport(below);
     }
 
     @Override
@@ -136,8 +161,8 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         List<ItemStack> drops = new ArrayList<>();
         drops.add(new ItemStack(item));
         BlockEntity be = params.getOptionalParameter(LootContextParams.BLOCK_ENTITY);
-        if (isVase() && be instanceof FlowerVaseBlockEntity vase && !vase.getFlower().isEmpty()) {
-            drops.add(vase.getFlower().copy());
+        if (isFlowerHolder() && be instanceof FlowerVaseBlockEntity holder && !holder.getFlower().isEmpty()) {
+            drops.add(holder.getFlower().copy());
         }
         if (isContainer() && be instanceof PorcelainContainerBlockEntity container) {
             container.addContentsToDrops(drops);
@@ -145,9 +170,9 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         return drops;
     }
 
-    /** 服务端用：确保彩瓷瓶有方块实体（兼容旧存档里没有方块实体的彩瓷瓶） */
+    /** 服务端用：确保彩瓷瓶 / 彩瓷花盆有方块实体（兼容旧存档里没有方块实体的方块） */
     @Nullable
-    private FlowerVaseBlockEntity vaseAt(Level level, BlockPos pos, BlockState state) {
+    private FlowerVaseBlockEntity flowerHolderAt(Level level, BlockPos pos, BlockState state) {
         if (level.getBlockEntity(pos) instanceof FlowerVaseBlockEntity be) {
             return be;
         }
@@ -161,18 +186,20 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
 
     @Override
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult) {
-        if (!isVase() || !PlacedPorcelainVaseBlock.isVaseFlower(stack)) {
+        boolean accepted = isVase() ? PlacedPorcelainVaseBlock.isVaseFlower(stack)
+                : isFlowerPot() && PlacedPorcelainVaseBlock.isPotPlant(stack);
+        if (!accepted) {
             return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         }
         if (level.isClientSide()) {
             return ItemInteractionResult.SUCCESS;
         }
-        FlowerVaseBlockEntity be = vaseAt(level, pos, state);
+        FlowerVaseBlockEntity be = flowerHolderAt(level, pos, state);
         if (be == null || !be.getFlower().isEmpty()) {
             return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         }
         be.setFlower(stack.copyWithCount(1));
-        level.sendBlockUpdated(pos, state, state, Block.UPDATE_ALL);
+        be.syncToClients();
         if (!player.getAbilities().instabuild) {
             stack.shrink(1);
         }
@@ -183,6 +210,31 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
 
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hitResult) {
+        if (isLamp()) {
+            if (!level.isClientSide) {
+                boolean lit = !state.getValue(PlacedPorcelainBlock.LIT);
+                level.setBlock(pos, state.setValue(PlacedPorcelainBlock.LIT, lit), Block.UPDATE_ALL);
+                level.playSound(null, pos,
+                        lit ? SoundEvents.FLINTANDSTEEL_USE : SoundEvents.CANDLE_EXTINGUISH,
+                        SoundSource.BLOCKS, 0.8F, lit ? 1.2F : 1.0F);
+                level.gameEvent(player, GameEvent.BLOCK_CHANGE, pos);
+            }
+            return InteractionResult.sidedSuccess(level.isClientSide());
+        }
+        if (isCenser()) {
+            if (!level.isClientSide) {
+                boolean smoking = !state.getValue(PlacedPorcelainBlock.SMOKING);
+                level.setBlock(pos, state.setValue(PlacedPorcelainBlock.SMOKING, smoking), Block.UPDATE_ALL);
+                level.playSound(null, pos,
+                        smoking ? SoundEvents.FLINTANDSTEEL_USE : SoundEvents.CANDLE_EXTINGUISH,
+                        SoundSource.BLOCKS, 0.8F, smoking ? 1.2F : 1.0F);
+                level.gameEvent(player, GameEvent.BLOCK_CHANGE, pos);
+            }
+            return InteractionResult.sidedSuccess(level.isClientSide());
+        }
+        if (isSeatedShape()) {
+            return SeatHelper.sit(level, pos, player, seatSurface());
+        }
         if (isContainer()) {
             if (level.isClientSide()) {
                 return InteractionResult.SUCCESS;
@@ -195,13 +247,13 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
             }
             return InteractionResult.CONSUME;
         }
-        if (!isVase()) {
+        if (!isFlowerHolder()) {
             return InteractionResult.PASS;
         }
         if (level.isClientSide()) {
             return InteractionResult.SUCCESS;
         }
-        FlowerVaseBlockEntity be = vaseAt(level, pos, state);
+        FlowerVaseBlockEntity be = flowerHolderAt(level, pos, state);
         if (be == null || be.getFlower().isEmpty()) {
             return InteractionResult.PASS;
         }
@@ -209,8 +261,34 @@ public class ColoredPlacedPorcelainBlock extends Block implements EntityBlock {
         if (!flower.isEmpty() && !player.getInventory().add(flower)) {
             player.drop(flower, false);
         }
-        level.sendBlockUpdated(pos, state, state, Block.UPDATE_ALL);
+        be.syncToClients();
         level.playSound(null, pos, SoundEvents.ITEM_FRAME_REMOVE_ITEM, SoundSource.BLOCKS, 1.0F, 1.2F);
         return InteractionResult.CONSUME;
+    }
+
+    /** 彩瓷灯：增加 lit 状态，默认点亮 */
+    public static final class Lamp extends ColoredPlacedPorcelainBlock {
+        public Lamp(Properties properties, int shape) {
+            super(properties, shape);
+            registerDefaultState(stateDefinition.any().setValue(TYPE, 0).setValue(PlacedPorcelainBlock.LIT, true));
+        }
+
+        @Override
+        protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+            builder.add(TYPE, PlacedPorcelainBlock.LIT);
+        }
+    }
+
+    /** 彩瓷香炉：增加 smoking 状态，默认冒烟 */
+    public static final class Censer extends ColoredPlacedPorcelainBlock {
+        public Censer(Properties properties, int shape) {
+            super(properties, shape);
+            registerDefaultState(stateDefinition.any().setValue(TYPE, 0).setValue(PlacedPorcelainBlock.SMOKING, true));
+        }
+
+        @Override
+        protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+            builder.add(TYPE, PlacedPorcelainBlock.SMOKING);
+        }
     }
 }

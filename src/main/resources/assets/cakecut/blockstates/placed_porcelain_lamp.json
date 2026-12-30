@@ -1,1 +1,1 @@
-{"variants": {"": {"model": "cakecut:block/placed_porcelain_lamp"}}}
+{"variants": {"lit=false": {"model": "cakecut:block/placed_porcelain_lamp"}, "lit=true": {"model": "cakecut:block/placed_porcelain_lamp"}}}

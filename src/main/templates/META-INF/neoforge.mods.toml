@@ -27,7 +27,7 @@ modId="${mod_id}" #mandatory
 version="${mod_version}" #mandatory
 
 # A display name for the mod
-displayName="蛋糕切片" #mandatory
+displayName="陶瓷工艺" #mandatory
 
 # A URL to query for updates for this mod. See the JSON update specification https://docs.neoforged.net/docs/misc/updatechecker/
 #updateJSONURL="https://change.me.example.invalid/updates.json" #optional
@@ -36,19 +36,20 @@ displayName="蛋糕切片" #mandatory
 #displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
 
 # A file name (in the root of the mod JAR) containing a logo for display
-#logoFile="examplemod.png" #optional
+logoFile="cakecut_logo.png" #optional
 
 # A text field displayed in the mod UI
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-#authors="蛋糕切片"
+#authors="陶瓷工艺"
 authors="CakeCut"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-把原版蛋糕切开分着吃：用蛋糕刀把放置的蛋糕一片一片切下来，得到蛋糕切片；
-切片可以装进瓷盘端给别人，吃完还会返还盘子。
+一个以中国传统瓷器与饮食为主题的生存模组：拉坯、上釉、搭窑烧制白瓷与十二种彩釉瓷器；
+瓷器可以摆放、插花、点灯、焚香、坐下休息，还能用瓷器图鉴收录 260 件基础瓷器并解锁成就；
+也可以用蛋糕刀把原版蛋糕切片装盘分着吃。
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

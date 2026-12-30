@@ -6,7 +6,6 @@ import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -43,7 +42,7 @@ public class ColoredPorcelainItem extends Item {
         BlockState supportState = level.getBlockState(supportPos);
         BlockPos placePos = supportPos.above();
         if (!level.isEmptyBlock(placePos)) return InteractionResult.PASS;
-        if (!supportState.is(BlockTags.PLANKS) && !supportState.is(BlockTags.WOODEN_SLABS)) {
+        if (!PorcelainSupport.canSupport(supportState)) {
             if (!level.isClientSide() && player != null) {
                 player.displayClientMessage(Component.translatable("message.cakecut.need_wood"), true);
             }
@@ -67,6 +66,9 @@ public class ColoredPorcelainItem extends Item {
         tooltip.add(Component.translatable("tooltip.cakecut.place_on_wood").withStyle(ChatFormatting.GRAY));
         if (shape == PorcelainType.SHAPE_VASE) {
             tooltip.add(Component.translatable("tooltip.cakecut.vase_flower").withStyle(ChatFormatting.GRAY));
+        }
+        if (shape == PorcelainType.SHAPE_FLOWER_POT) {
+            tooltip.add(Component.translatable("tooltip.cakecut.flower_pot_flower").withStyle(ChatFormatting.GRAY));
         }
         if (PorcelainType.isContainerShape(shape)) {
             tooltip.add(Component.translatable("tooltip.cakecut.container_slots", PorcelainType.containerSlots(shape))

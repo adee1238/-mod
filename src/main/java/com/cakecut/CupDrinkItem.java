@@ -9,7 +9,6 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -56,7 +55,7 @@ public class CupDrinkItem extends Item {
         if (!level.isEmptyBlock(placePos)) {
             return InteractionResult.PASS;
         }
-        if (!supportState.is(BlockTags.PLANKS) && !supportState.is(BlockTags.WOODEN_SLABS)) {
+        if (!PorcelainSupport.canSupport(supportState)) {
             return InteractionResult.PASS;
         }
         if (!level.isClientSide()) {

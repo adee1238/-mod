@@ -96,16 +96,8 @@ public final class ModItems {
             () -> new WetBlankItem(new Item.Properties()));
     public static final DeferredItem<PorcelainTeapotItem> PORCELAIN_TEAPOT = ITEMS.register("porcelain_teapot",
             () -> new PorcelainTeapotItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_TEAPOT.get()));
-    public static final DeferredItem<Item> PORCELAIN_TEAPOT_WATER = ITEMS.register("porcelain_teapot_water",
-            () -> new Item(new Item.Properties().stacksTo(16)) {
-                @Override
-                public void appendHoverText(net.minecraft.world.item.ItemStack stack, net.minecraft.world.item.Item.TooltipContext context,
-                                            java.util.List<net.minecraft.network.chat.Component> tooltip,
-                                            net.minecraft.world.item.TooltipFlag flag) {
-                    tooltip.add(net.minecraft.network.chat.Component.translatable("tooltip.cakecut.porcelain_teapot_water")
-                            .withStyle(net.minecraft.ChatFormatting.GRAY));
-                }
-            });
+    public static final DeferredItem<PorcelainTeapotWaterItem> PORCELAIN_TEAPOT_WATER = ITEMS.register("porcelain_teapot_water",
+            () -> new PorcelainTeapotWaterItem(new Item.Properties().stacksTo(16)));
 
     /** ---- 新器型：瓷罐（带盖摆件） ---- */
     public static final DeferredItem<Item> JAR_MOLD = ITEMS.register("jar_mold",
@@ -222,6 +214,10 @@ public final class ModItems {
     /** 研究台：放入破损瓷器进行研究，解锁对应的瓷器烧制配方 */
     public static final DeferredItem<Item> RESEARCH_TABLE = ITEMS.register("research_table",
             () -> new net.minecraft.world.item.BlockItem(ModBlocks.RESEARCH_TABLE.get(), new Item.Properties()));
+
+    /** 瓷器图鉴：右键打开，记录玩家获得过的白瓷与彩瓷 */
+    public static final DeferredItem<PorcelainCodexItem> PORCELAIN_CODEX = ITEMS.register("porcelain_codex",
+            () -> new PorcelainCodexItem(new Item.Properties().stacksTo(1)));
 
     /** 瓷盘装食物：原版食物放到瓷盘上，吃完返还空瓷盘 */
     public static final DeferredItem<Item> PORCELAIN_PLATE_FOOD = ITEMS.register("porcelain_plate_food",

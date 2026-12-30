@@ -6,7 +6,6 @@ import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -48,7 +47,7 @@ public class PlateCakeSliceItem extends Item {
             return InteractionResult.PASS;
         }
 
-        if (!supportState.is(BlockTags.PLANKS) && !supportState.is(BlockTags.WOODEN_SLABS)) {
+        if (!PorcelainSupport.canSupport(supportState)) {
             if (!level.isClientSide() && player != null) {
                 player.displayClientMessage(Component.translatable("message.cakecut.need_wood"), true);
             }

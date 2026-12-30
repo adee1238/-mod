@@ -20,6 +20,9 @@ public class CenserBlockEntity extends BlockEntity {
         if (!level.isClientSide) {
             return;
         }
+        if (state.hasProperty(PlacedPorcelainBlock.SMOKING) && !state.getValue(PlacedPorcelainBlock.SMOKING)) {
+            return;
+        }
         RandomSource random = level.random;
         if (random.nextInt(7) == 0) {
             double x = pos.getX() + 0.5 + (random.nextDouble() - 0.5) * 0.14;

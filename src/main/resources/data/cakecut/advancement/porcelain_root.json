@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "collected": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "advancements.cakecut.porcelain_root.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "cakecut:porcelain_codex"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.cakecut.porcelain_root.title"
+    }
+  },
+  "requirements": [
+    [
+      "collected"
+    ]
+  ]
+}

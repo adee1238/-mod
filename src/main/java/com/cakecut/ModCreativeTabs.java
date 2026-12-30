@@ -16,19 +16,17 @@ public final class ModCreativeTabs {
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.cakecut"))
                     .withTabsBefore(CreativeModeTabs.FOOD_AND_DRINKS)
-                    .icon(() -> new ItemStack(ModItems.PLATE_CAKE_SLICE.get()))
+                    .icon(() -> new ItemStack(ModItems.coloredItem(PorcelainType.BLUE_WHITE, PorcelainType.SHAPE_VASE).get()))
                     .displayItems((parameters, output) -> {
                         output.accept(ModItems.CAKE_KNIFE.get());
                         output.accept(ModItems.CAKE_SLICE.get());
                         output.accept(ModItems.CERAMIC_PLATE.get());
                         output.accept(ModItems.PLATE_CAKE_SLICE.get());
                         output.accept(PlateFillRecipe.createFilledPlate(new ItemStack(net.minecraft.world.item.Items.COOKED_BEEF)));
-                        for (ItemStack plateDish : FarmerDelightCompat.creativePlateDishes()) {
-                            output.accept(plateDish);
-                        }
                         output.accept(ModItems.KILN_BRICK.get());
                         output.accept(ModItems.KILN_CORE.get());
                         output.accept(ModItems.RESEARCH_TABLE.get());
+                        output.accept(ModItems.PORCELAIN_CODEX.get());
                         for (ClayKind kind : ClayKind.values()) {
                             output.accept(ModItems.CLAY_BLOCKS.get(kind).get());
                             output.accept(ModItems.CLAY_BALLS.get(kind).get());
@@ -39,17 +37,11 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.BOWL_MOLD.get());
                         output.accept(ModItems.WET_BOWL_BLANK.get());
                         output.accept(ModItems.PORCELAIN_BOWL.get());
-                        for (ItemStack riceBowl : FarmerDelightCompat.creativeRiceBowls()) {
-                            output.accept(riceBowl);
-                        }
                         output.accept(ModItems.CUP_MOLD.get());
                         output.accept(ModItems.WET_CUP_BLANK.get());
                         output.accept(ModItems.PORCELAIN_CUP.get());
                         output.accept(ModItems.PORCELAIN_CUP_WATER.get());
                         output.accept(ModItems.PORCELAIN_CUP_MILK.get());
-                        for (ItemStack cupDrink : FarmerDelightCompat.creativeCupDrinks()) {
-                            output.accept(cupDrink);
-                        }
                         output.accept(ModItems.VASE_MOLD.get());
                         output.accept(ModItems.WET_VASE_BLANK.get());
                         output.accept(ModItems.PORCELAIN_VASE.get());

@@ -22,6 +22,9 @@ public final class ModMenus {
     public static final DeferredHolder<MenuType<?>, MenuType<PorcelainContainerMenu>> PORCELAIN_CONTAINER =
             MENUS.register("porcelain_container", () -> IMenuTypeExtension.create(PorcelainContainerMenu::new));
 
+    public static final DeferredHolder<MenuType<?>, MenuType<PorcelainCodexMenu>> PORCELAIN_CODEX =
+            MENUS.register("porcelain_codex", () -> IMenuTypeExtension.create(PorcelainCodexMenu::new));
+
     private ModMenus() {
     }
 }

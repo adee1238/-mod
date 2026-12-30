@@ -1,0 +1,28 @@
+{
+  "parent": "cakecut:porcelain_root",
+  "criteria": {
+    "collected": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.cakecut.porcelain_all.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "cakecut:porcelain_vase"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.cakecut.porcelain_all.title"
+    }
+  },
+  "requirements": [
+    [
+      "collected"
+    ]
+  ]
+}

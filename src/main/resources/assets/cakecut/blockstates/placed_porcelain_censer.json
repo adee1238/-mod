@@ -1,1 +1,1 @@
-{"variants": {"": {"model": "cakecut:block/placed_porcelain_censer"}}}
+{"variants": {"smoking=false": {"model": "cakecut:block/placed_porcelain_censer"}, "smoking=true": {"model": "cakecut:block/placed_porcelain_censer"}}}

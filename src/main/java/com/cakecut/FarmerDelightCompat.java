@@ -94,68 +94,6 @@ public final class FarmerDelightCompat {
         return item == null ? ItemStack.EMPTY : new ItemStack(item);
     }
 
-    /** 生成“瓷碗装农夫乐事米饭”的展示物品；没装农夫乐事时返回空列表 */
-    public static List<ItemStack> creativeRiceBowls() {
-        List<ItemStack> result = new ArrayList<>();
-        if (!isLoaded()) {
-            return result;
-        }
-        for (ResourceLocation id : List.of(
-                ResourceLocation.fromNamespaceAndPath(MOD_ID, "cooked_rice"),
-                ResourceLocation.fromNamespaceAndPath(MOD_ID, "fried_rice"),
-                ResourceLocation.fromNamespaceAndPath(MOD_ID, "mushroom_rice"))) {
-            Item item = BuiltInRegistries.ITEM.getOptional(id).orElse(null);
-            if (item == null) {
-                continue;
-            }
-            ItemStack bowl = BowlFillRecipe.createFilledBowl(new ItemStack(item));
-            if (!bowl.isEmpty()) {
-                result.add(bowl);
-            }
-        }
-        return result;
-    }
-
-    /** 生成“瓷盘装农夫乐事菜点”的展示物品；没装农夫乐事时返回空列表 */
-    public static List<ItemStack> creativePlateDishes() {
-        List<ItemStack> result = new ArrayList<>();
-        if (!isLoaded()) {
-            return result;
-        }
-        for (String path : PLATE_DISH_PATHS) {
-            Item item = BuiltInRegistries.ITEM.getOptional(
-                    ResourceLocation.fromNamespaceAndPath(MOD_ID, path)).orElse(null);
-            if (item == null) {
-                continue;
-            }
-            ItemStack plate = PlateFillRecipe.createFilledPlate(new ItemStack(item));
-            if (!plate.isEmpty()) {
-                result.add(plate);
-            }
-        }
-        return result;
-    }
-
-    /** 生成“瓷杯装农夫乐事饮品”的展示物品；没装农夫乐事时返回空列表 */
-    public static List<ItemStack> creativeCupDrinks() {
-        List<ItemStack> result = new ArrayList<>();
-        if (!isLoaded()) {
-            return result;
-        }
-        for (String path : CUP_DRINK_PATHS) {
-            Item item = BuiltInRegistries.ITEM.getOptional(
-                    ResourceLocation.fromNamespaceAndPath(MOD_ID, path)).orElse(null);
-            if (item == null) {
-                continue;
-            }
-            ItemStack cup = CupFillRecipe.createFilledCupDrink(new ItemStack(item));
-            if (!cup.isEmpty()) {
-                result.add(cup);
-            }
-        }
-        return result;
-    }
-
     /**
      * 还原农夫乐事饮品喝完后的特殊效果（不反射调用 FD 的类）：
      * 西瓜汁回复 2 点生命；热可可清除一个可被牛奶清除的有害效果；奶瓶清除一个可被牛奶清除的效果。

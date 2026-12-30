@@ -7,7 +7,6 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -45,7 +44,7 @@ public class PlateWithFoodItem extends Item {
         BlockState supportState = level.getBlockState(supportPos);
         BlockPos placePos = supportPos.above();
         if (!level.isEmptyBlock(placePos)) return InteractionResult.PASS;
-        if (!supportState.is(BlockTags.PLANKS) && !supportState.is(BlockTags.WOODEN_SLABS)) return InteractionResult.PASS;
+        if (!PorcelainSupport.canSupport(supportState)) return InteractionResult.PASS;
         ItemStack content = context.getItemInHand().get(ModComponents.BOWL_CONTENT.get());
         if (content == null || content.isEmpty()) return InteractionResult.PASS;
         if (!level.isClientSide()) {
