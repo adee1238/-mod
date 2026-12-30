@@ -137,6 +137,56 @@ public final class ModBlocks {
                     Block.box(2.0, 0.0, 2.0, 14.0, 12.0, 14.0),
                     () -> ModItems.PORCELAIN_VAT.get()));
 
+    /** 摆在木板上的扩展白瓷：瓷花盆 / 瓷勺 / 笔筒 / 水注 / 瓷绣墩 / 筷枕 / 砚台 */
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_FLOWER_POT = BLOCKS.register(
+            "placed_porcelain_flower_pot",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(4.0, 0.0, 4.0, 12.0, 8.0, 12.0),
+                    () -> ModItems.PORCELAIN_FLOWER_POT.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_SPOON = BLOCKS.register(
+            "placed_porcelain_spoon",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(3.0, 0.0, 4.0, 13.0, 2.0, 12.0),
+                    () -> ModItems.PORCELAIN_SPOON.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_BRUSH_POT = BLOCKS.register(
+            "placed_porcelain_brush_pot",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(4.0, 0.0, 4.0, 12.0, 12.0, 12.0),
+                    () -> ModItems.PORCELAIN_BRUSH_POT.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_WATER_DROPPER = BLOCKS.register(
+            "placed_porcelain_water_dropper",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(3.0, 0.0, 5.0, 14.0, 8.0, 12.0),
+                    () -> ModItems.PORCELAIN_WATER_DROPPER.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_GARDEN_STOOL = BLOCKS.register(
+            "placed_porcelain_garden_stool",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(3.0, 0.0, 3.0, 13.0, 10.0, 13.0),
+                    () -> ModItems.PORCELAIN_GARDEN_STOOL.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_CHOPSTICK_REST = BLOCKS.register(
+            "placed_porcelain_chopstick_rest",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.0, 0.0, 5.0, 14.0, 4.0, 11.0),
+                    () -> ModItems.PORCELAIN_CHOPSTICK_REST.get()));
+
+    public static final DeferredBlock<PlacedPorcelainBlock> PLACED_PORCELAIN_INKSTONE = BLOCKS.register(
+            "placed_porcelain_inkstone",
+            () -> new PlacedPorcelainBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F),
+                    Block.box(2.0, 0.0, 5.0, 14.0, 2.0, 12.0),
+                    () -> ModItems.PORCELAIN_INKSTONE.get()));
+
     /** 白瓷瓶和彩瓷瓶共用同一种方块实体类型（记录插在瓶里的花） */
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FlowerVaseBlockEntity>> PLACED_VASE_BE =
             BLOCK_ENTITIES.register("placed_porcelain_vase",
@@ -203,6 +253,15 @@ public final class ModBlocks {
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AncientKilnCoreBlockEntity>> ANCIENT_KILN_CORE_BE =
             BLOCK_ENTITIES.register("ancient_kiln_core",
                     () -> BlockEntityType.Builder.of(AncientKilnCoreBlockEntity::new, ANCIENT_KILN_CORE.get()).build(null));
+
+    /** ---- 研究台：研究破损瓷器，解锁对应配方 ---- */
+    public static final DeferredBlock<ResearchTableBlock> RESEARCH_TABLE = BLOCKS.register(
+            "research_table",
+            () -> new ResearchTableBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.CRAFTING_TABLE).strength(2.5F)));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ResearchTableBlockEntity>> RESEARCH_TABLE_BE =
+            BLOCK_ENTITIES.register("research_table",
+                    () -> BlockEntityType.Builder.of(ResearchTableBlockEntity::new, RESEARCH_TABLE.get()).build(null));
 
     /**
      * 风箱：装了机械动力（Create）时注册成可接传动轴的动力学风箱，

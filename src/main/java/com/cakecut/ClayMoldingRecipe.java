@@ -18,20 +18,9 @@ public class ClayMoldingRecipe extends CustomRecipe {
     }
 
     private static ItemStack blankForMold(ItemStack mold) {
-        if (mold.is(ModItems.PLATE_MOLD.get())) return new ItemStack(ModItems.WET_PLATE_BLANK.get());
-        if (mold.is(ModItems.BOWL_MOLD.get())) return new ItemStack(ModItems.WET_BOWL_BLANK.get());
-        if (mold.is(ModItems.CUP_MOLD.get())) return new ItemStack(ModItems.WET_CUP_BLANK.get());
-        if (mold.is(ModItems.VASE_MOLD.get())) return new ItemStack(ModItems.WET_VASE_BLANK.get());
-        if (mold.is(ModItems.DISH_MOLD.get())) return new ItemStack(ModItems.WET_DISH_BLANK.get());
-        if (mold.is(ModItems.TEAPOT_MOLD.get())) return new ItemStack(ModItems.WET_TEAPOT_BLANK.get());
-        if (mold.is(ModItems.JAR_MOLD.get())) return new ItemStack(ModItems.WET_JAR_BLANK.get());
-        if (mold.is(ModItems.BOX_MOLD.get())) return new ItemStack(ModItems.WET_BOX_BLANK.get());
-        if (mold.is(ModItems.PILLOW_MOLD.get())) return new ItemStack(ModItems.WET_PILLOW_BLANK.get());
-        if (mold.is(ModItems.ZUN_MOLD.get())) return new ItemStack(ModItems.WET_ZUN_BLANK.get());
-        if (mold.is(ModItems.CENSER_MOLD.get())) return new ItemStack(ModItems.WET_CENSER_BLANK.get());
-        if (mold.is(ModItems.LAMP_MOLD.get())) return new ItemStack(ModItems.WET_LAMP_BLANK.get());
-        if (mold.is(ModItems.VAT_MOLD.get())) return new ItemStack(ModItems.WET_VAT_BLANK.get());
-        return ItemStack.EMPTY;
+        int shape = ModItems.moldShape(mold);
+        if (shape < 0) return ItemStack.EMPTY;
+        return new ItemStack(ModItems.wetBlankItem(shape).get());
     }
 
     private record Match(ItemStack mold, ClayKind kind) {

@@ -28,6 +28,7 @@ public final class ModCreativeTabs {
                         }
                         output.accept(ModItems.KILN_BRICK.get());
                         output.accept(ModItems.KILN_CORE.get());
+                        output.accept(ModItems.RESEARCH_TABLE.get());
                         for (ClayKind kind : ClayKind.values()) {
                             output.accept(ModItems.CLAY_BLOCKS.get(kind).get());
                             output.accept(ModItems.CLAY_BALLS.get(kind).get());
@@ -80,6 +81,27 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.VAT_MOLD.get());
                         output.accept(ModItems.WET_VAT_BLANK.get());
                         output.accept(ModItems.PORCELAIN_VAT.get());
+                        output.accept(ModItems.FLOWER_POT_MOLD.get());
+                        output.accept(ModItems.WET_FLOWER_POT_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_FLOWER_POT.get());
+                        output.accept(ModItems.SPOON_MOLD.get());
+                        output.accept(ModItems.WET_SPOON_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_SPOON.get());
+                        output.accept(ModItems.BRUSH_POT_MOLD.get());
+                        output.accept(ModItems.WET_BRUSH_POT_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_BRUSH_POT.get());
+                        output.accept(ModItems.WATER_DROPPER_MOLD.get());
+                        output.accept(ModItems.WET_WATER_DROPPER_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_WATER_DROPPER.get());
+                        output.accept(ModItems.GARDEN_STOOL_MOLD.get());
+                        output.accept(ModItems.WET_GARDEN_STOOL_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_GARDEN_STOOL.get());
+                        output.accept(ModItems.CHOPSTICK_REST_MOLD.get());
+                        output.accept(ModItems.WET_CHOPSTICK_REST_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_CHOPSTICK_REST.get());
+                        output.accept(ModItems.INKSTONE_MOLD.get());
+                        output.accept(ModItems.WET_INKSTONE_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_INKSTONE.get());
                         for (ClayKind kind : ClayKind.values()) {
                             ItemStack sample = new ItemStack(ModItems.WET_BOWL_BLANK.get());
                             sample.set(ModComponents.CLAY_KIND.get(), kind.getId());
@@ -97,6 +119,16 @@ public final class ModCreativeTabs {
                         for (int sh = 0; sh < PorcelainType.SHAPE_IDS.length; sh++) {
                             for (PorcelainType t : PorcelainType.values()) {
                                 output.accept(ModItems.coloredItem(t, sh).get());
+                            }
+                        }
+                        for (int sh = 0; sh < PorcelainType.SHAPE_IDS.length; sh++) {
+                            if (ModItems.BROKEN_WHITE.containsKey(sh)) {
+                                output.accept(ModItems.BROKEN_WHITE.get(sh).get());
+                            }
+                        }
+                        for (int sh = 0; sh < PorcelainType.SHAPE_IDS.length; sh++) {
+                            for (PorcelainType t : PorcelainType.values()) {
+                                output.accept(ModItems.BROKEN_COLORED.get(sh).get(t).get());
                             }
                         }
                     })

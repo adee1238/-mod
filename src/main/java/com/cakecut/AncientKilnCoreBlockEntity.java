@@ -9,11 +9,13 @@ import net.minecraft.world.ContainerHelper;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 import java.util.Map;
+import java.util.UUID;
 
 /**
  * 古代窑炉核心：
@@ -38,6 +40,7 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
     private final NonNullList<ItemStack> items = NonNullList.withSize(SLOT_COUNT, ItemStack.EMPTY);
     private int heat = 0;
     private int progress = 0;
+    private UUID owner;
 
     public AncientKilnCoreBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlocks.ANCIENT_KILN_CORE_BE.get(), pos, state);
@@ -48,19 +51,8 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
     }
 
     public static int blankShape(ItemStack blank) {
-        if (blank.is(ModItems.WET_BOWL_BLANK.get())) return PorcelainType.SHAPE_BOWL;
-        if (blank.is(ModItems.WET_CUP_BLANK.get())) return PorcelainType.SHAPE_CUP;
-        if (blank.is(ModItems.WET_VASE_BLANK.get())) return PorcelainType.SHAPE_VASE;
-        if (blank.is(ModItems.WET_DISH_BLANK.get())) return PorcelainType.SHAPE_DISH;
-        if (blank.is(ModItems.WET_TEAPOT_BLANK.get())) return PorcelainType.SHAPE_TEAPOT;
-        if (blank.is(ModItems.WET_JAR_BLANK.get())) return PorcelainType.SHAPE_JAR;
-        if (blank.is(ModItems.WET_BOX_BLANK.get())) return PorcelainType.SHAPE_BOX;
-        if (blank.is(ModItems.WET_PILLOW_BLANK.get())) return PorcelainType.SHAPE_PILLOW;
-        if (blank.is(ModItems.WET_ZUN_BLANK.get())) return PorcelainType.SHAPE_ZUN;
-        if (blank.is(ModItems.WET_CENSER_BLANK.get())) return PorcelainType.SHAPE_CENSER;
-        if (blank.is(ModItems.WET_LAMP_BLANK.get())) return PorcelainType.SHAPE_LAMP;
-        if (blank.is(ModItems.WET_VAT_BLANK.get())) return PorcelainType.SHAPE_VAT;
-        return PorcelainType.SHAPE_PLATE;
+        int shape = ModItems.wetBlankShape(blank);
+        return shape < 0 ? PorcelainType.SHAPE_PLATE : shape;
     }
 
     public static PorcelainType glazeType(ItemStack stack) {
@@ -73,6 +65,28 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
 
     public int getHeat() { return heat; }
     public int getProgress() { return progress; }
+
+    public void setOwner(Player player) {
+        if (player == null) return;
+        if (!player.getUUID().equals(owner)) {
+            owner = player.getUUID();
+            setChanged();
+        }
+    }
+
+    public Player getOwnerPlayer() {
+        if (owner == null || !(level instanceof ServerLevel serverLevel)) return null;
+        return serverLevel.getPlayerByUUID(owner);
+    }
+
+    /** 0 = 还没放素坯/釉料或配方已解锁；1 = 这种“器型 + 釉色”尚未研究解锁 */
+    public int getLockStatus() {
+        ItemStack input = items.get(SLOT_INPUT);
+        if (input.isEmpty()) return 0;
+        PorcelainType glazeT = glazeType(items.get(SLOT_GLAZE));
+        if (glazeT == null) return 0;
+        return ResearchData.isUnlocked(getOwnerPlayer(), glazeT, blankShape(input)) ? 0 : 1;
+    }
 
     public void addHeat(int amount) {
         heat = Math.min(MAX_HEAT, heat + amount);
@@ -98,7 +112,8 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         ItemStack input = be.items.get(SLOT_INPUT);
         ItemStack glaze = be.items.get(SLOT_GLAZE);
         PorcelainType glazeT = glazeType(glaze);
-        boolean canFire = be.heat >= MIN_HEAT_TO_FIRE && !input.isEmpty() && glazeT != null && be.canAcceptResult(input, glazeT);
+        boolean canFire = be.heat >= MIN_HEAT_TO_FIRE && !input.isEmpty() && glazeT != null
+                && be.getLockStatus() == 0 && be.canAcceptResult(input, glazeT);
 
         if (be.heat > 0) {
             be.heat--;
@@ -174,15 +189,19 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
     public ContainerData createData() {
         return new ContainerData() {
             @Override
-            public int getCount() { return 2; }
+            public int getCount() { return 3; }
 
             @Override
-            public int get(int index) { return index == 0 ? heat : progress; }
+            public int get(int index) {
+                if (index == 0) return heat;
+                if (index == 1) return progress;
+                return getLockStatus();
+            }
 
             @Override
             public void set(int index, int value) {
                 if (index == 0) heat = value;
-                else progress = value;
+                else if (index == 1) progress = value;
             }
         };
     }
@@ -243,6 +262,7 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         ContainerHelper.saveAllItems(tag, items, registries);
         tag.putInt("Heat", heat);
         tag.putInt("Progress", progress);
+        if (owner != null) tag.putString("Owner", owner.toString());
     }
 
     @Override
@@ -252,5 +272,7 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         if (tag.contains("Items")) ContainerHelper.loadAllItems(tag, items, registries);
         heat = tag.getInt("Heat");
         progress = tag.getInt("Progress");
+        owner = null;
+        if (tag.hasUUID("Owner")) owner = tag.getUUID("Owner");
     }
 }

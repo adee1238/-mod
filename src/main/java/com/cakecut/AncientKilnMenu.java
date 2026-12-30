@@ -22,13 +22,14 @@ public class AncientKilnMenu extends AbstractContainerMenu {
     private static final int INV_START = 4;
     private static final int HOTBAR_START = 31;
     private static final int HOTBAR_END = 40;
-    private static final int DATA_COUNT = 2;
+    private static final int DATA_COUNT = 3;
 
     private final Container container;
     private final ContainerData data;
 
     public AncientKilnMenu(int id, Inventory playerInv, AncientKilnCoreBlockEntity be) {
         this(id, playerInv, (Container) be, be.createData());
+        be.setOwner(playerInv.player);
     }
 
     public AncientKilnMenu(int id, Inventory playerInv, RegistryFriendlyByteBuf buf) {
@@ -102,6 +103,9 @@ public class AncientKilnMenu extends AbstractContainerMenu {
     public int getHeat() { return data.get(0); }
     public int getProgress() { return data.get(1); }
     public int getCookTotal() { return AncientKilnCoreBlockEntity.COOK_TOTAL; }
+
+    /** 1 = 素坯 + 釉料对应的彩瓷配方还没研究解锁 */
+    public int getLockStatus() { return data.get(2); }
 
     @Override
     public boolean stillValid(Player player) {

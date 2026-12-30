@@ -148,6 +148,4828 @@
           "weight": 3
         }
       ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:plains",
+              "minecraft:sunflower_plains",
+              "minecraft:snowy_plains",
+              "minecraft:windswept_hills",
+              "minecraft:windswept_forest",
+              "minecraft:windswept_gravelly_hills",
+              "minecraft:meadow",
+              "minecraft:frozen_peaks",
+              "minecraft:jagged_peaks",
+              "minecraft:stony_peaks",
+              "minecraft:snowy_slopes",
+              "minecraft:cherry_grove"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:plains",
+              "minecraft:sunflower_plains",
+              "minecraft:snowy_plains",
+              "minecraft:windswept_hills",
+              "minecraft:windswept_forest",
+              "minecraft:windswept_gravelly_hills",
+              "minecraft:meadow",
+              "minecraft:frozen_peaks",
+              "minecraft:jagged_peaks",
+              "minecraft:stony_peaks",
+              "minecraft:snowy_slopes",
+              "minecraft:cherry_grove"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_blue_white_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_underglaze_red_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_famille_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:savanna",
+              "minecraft:savanna_plateau",
+              "minecraft:windswept_savanna",
+              "minecraft:badlands",
+              "minecraft:eroded_badlands",
+              "minecraft:wooded_badlands"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:savanna",
+              "minecraft:savanna_plateau",
+              "minecraft:windswept_savanna",
+              "minecraft:badlands",
+              "minecraft:eroded_badlands",
+              "minecraft:wooded_badlands"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jihong_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:swamp",
+              "minecraft:mangrove_swamp",
+              "minecraft:dark_forest"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:swamp",
+              "minecraft:mangrove_swamp",
+              "minecraft:dark_forest"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jian_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:forest",
+              "minecraft:flower_forest",
+              "minecraft:birch_forest",
+              "minecraft:old_growth_birch_forest",
+              "minecraft:grove",
+              "minecraft:river",
+              "minecraft:frozen_river",
+              "minecraft:stony_shore"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:forest",
+              "minecraft:flower_forest",
+              "minecraft:birch_forest",
+              "minecraft:old_growth_birch_forest",
+              "minecraft:grove",
+              "minecraft:river",
+              "minecraft:frozen_river",
+              "minecraft:stony_shore"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_celadon_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ru_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_ge_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jun_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_jilan_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:desert",
+              "minecraft:beach",
+              "minecraft:snowy_beach"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:desert",
+              "minecraft:beach",
+              "minecraft:snowy_beach"
+            ]
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_plate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_bowl",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_cup",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vase",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_sancai_inkstone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_yellow_glaze_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:porcelain_inkstone",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_dish",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_teapot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_jar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_box",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_pillow",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_zun",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_censer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_lamp",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_vat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_flower_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_spoon",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_brush_pot",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_water_dropper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_garden_stool",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_chopstick_rest",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:broken_porcelain_inkstone",
+          "weight": 1
+        }
+      ]
     }
   ]
 }

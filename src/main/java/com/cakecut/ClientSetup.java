@@ -16,6 +16,7 @@ public class ClientSetup {
     public static void onRegisterScreens(RegisterMenuScreensEvent event) {
         event.register(ModMenus.KILN.get(), KilnScreen::new);
         event.register(ModMenus.ANCIENT_KILN.get(), AncientKilnScreen::new);
+        event.register(ModMenus.RESEARCH_TABLE.get(), ResearchTableScreen::new);
     }
 
     @SubscribeEvent

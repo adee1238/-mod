@@ -52,6 +52,12 @@ public class KilnScreen extends AbstractContainerScreen<KilnMenu> {
         gg.drawCenteredString(this.font, bad, 142, 12, TEXT_COLOR);
         gg.drawCenteredString(this.font, fuel, 26, 44, TEXT_COLOR);
 
+        // 未研究解锁提示
+        if (this.menu.getLockStatus() == 1) {
+            gg.drawCenteredString(this.font, Component.translatable("gui.cakecut.kiln.locked"),
+                    this.imageWidth / 2, 82, 0xB91C1C);
+        }
+
         // 物品栏标题
         gg.drawString(this.font, this.playerInventoryTitle, this.inventoryLabelX, this.inventoryLabelY, TEXT_COLOR, false);
     }

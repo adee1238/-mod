@@ -16,6 +16,9 @@ public final class ModMenus {
     public static final DeferredHolder<MenuType<?>, MenuType<AncientKilnMenu>> ANCIENT_KILN =
             MENUS.register("ancient_kiln", () -> IMenuTypeExtension.create(AncientKilnMenu::new));
 
+    public static final DeferredHolder<MenuType<?>, MenuType<ResearchTableMenu>> RESEARCH_TABLE =
+            MENUS.register("research_table", () -> IMenuTypeExtension.create(ResearchTableMenu::new));
+
     private ModMenus() {
     }
 }

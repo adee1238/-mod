@@ -28,9 +28,16 @@ public enum PorcelainType {
     public static final int SHAPE_CENSER = 10;
     public static final int SHAPE_LAMP = 11;
     public static final int SHAPE_VAT = 12;
-    public static final String[] SHAPE_IDS = {"plate", "bowl", "cup", "vase", "dish", "teapot", "jar", "box", "pillow", "zun", "censer", "lamp", "vat"};
-    public static final String[] SHAPE_ZH = {"瓷盘", "瓷碗", "瓷杯", "瓷瓶", "瓷碟", "瓷壶", "瓷罐", "瓷盒", "瓷枕", "瓷尊", "瓷香炉", "瓷灯", "瓷缸"};
-    public static final String[] SHAPE_EN = {"Plate", "Bowl", "Cup", "Vase", "Dish", "Teapot", "Jar", "Box", "Pillow", "Zun", "Censer", "Lamp", "Vat"};
+    public static final int SHAPE_FLOWER_POT = 13;
+    public static final int SHAPE_SPOON = 14;
+    public static final int SHAPE_BRUSH_POT = 15;
+    public static final int SHAPE_WATER_DROPPER = 16;
+    public static final int SHAPE_GARDEN_STOOL = 17;
+    public static final int SHAPE_CHOPSTICK_REST = 18;
+    public static final int SHAPE_INKSTONE = 19;
+    public static final String[] SHAPE_IDS = {"plate", "bowl", "cup", "vase", "dish", "teapot", "jar", "box", "pillow", "zun", "censer", "lamp", "vat", "flower_pot", "spoon", "brush_pot", "water_dropper", "garden_stool", "chopstick_rest", "inkstone"};
+    public static final String[] SHAPE_ZH = {"瓷盘", "瓷碗", "瓷杯", "瓷瓶", "瓷碟", "瓷壶", "瓷罐", "瓷盒", "瓷枕", "瓷尊", "瓷香炉", "瓷灯", "瓷缸", "瓷花盆", "瓷勺", "笔筒", "水注", "瓷绣墩", "筷枕", "砚台"};
+    public static final String[] SHAPE_EN = {"Plate", "Bowl", "Cup", "Vase", "Dish", "Teapot", "Jar", "Box", "Pillow", "Zun", "Censer", "Lamp", "Vat", "Flower Pot", "Spoon", "Brush Pot", "Water Dropper", "Garden Stool", "Chopstick Rest", "Inkstone"};
 
     private final String id;
     private final String zh;
@@ -51,6 +58,11 @@ public enum PorcelainType {
     }
 
     public String shardId() { return id + "_shard"; }
+
+    /** 开局自带的四种白瓷器型：瓷盘、瓷碗、瓷杯、瓷瓶 */
+    public static boolean isStarterShape(int shape) {
+        return shape == SHAPE_PLATE || shape == SHAPE_BOWL || shape == SHAPE_CUP || shape == SHAPE_VASE;
+    }
     public String glazeId() { return id + "_glaze"; }
 
     public static PorcelainType byIndex(int i) {

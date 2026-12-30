@@ -77,7 +77,11 @@ public class AncientKilnScreen extends AbstractContainerScreen<AncientKilnMenu> 
                 heat >= AncientKilnCoreBlockEntity.MIN_HEAT_TO_FIRE ? 0x9A3412 : TEXT_COLOR, false);
         Component status;
         int statusColor;
-        if (heat <= 0) {
+        boolean locked = this.menu.getLockStatus() == 1;
+        if (locked) {
+            status = Component.translatable("gui.cakecut.ancient_kiln.status_locked");
+            statusColor = 0xB91C1C;
+        } else if (heat <= 0) {
             status = Component.translatable("gui.cakecut.ancient_kiln.status_off");
             statusColor = 0x6B7280;
         } else if (heat < AncientKilnCoreBlockEntity.MIN_HEAT_TO_FIRE) {
@@ -97,7 +101,10 @@ public class AncientKilnScreen extends AbstractContainerScreen<AncientKilnMenu> 
         ItemStack glazeStack = this.menu.getSlot(AncientKilnMenu.SLOT_GLAZE).getItem();
         ClayKind clay = ClayKind.fromStack(inputStack);
         PorcelainType glazeType = AncientKilnCoreBlockEntity.glazeType(glazeStack);
-        if (clay != null && glazeType != null) {
+        if (locked) {
+            gg.drawCenteredString(this.font, Component.translatable("gui.cakecut.ancient_kiln.locked"),
+                    this.imageWidth / 2, 80, 0xB91C1C);
+        } else if (clay != null && glazeType != null) {
             boolean match = clay.isCompatible(glazeType);
             Component clayStatus = match
                     ? Component.translatable("gui.cakecut.ancient_kiln.clay_match", clay.displayName())

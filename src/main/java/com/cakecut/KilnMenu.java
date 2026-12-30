@@ -25,7 +25,7 @@ public class KilnMenu extends AbstractContainerMenu {
     private static final int INV_START = 4;
     private static final int HOTBAR_START = 31;
     private static final int HOTBAR_END = 40;
-    private static final int DATA_COUNT = 2;
+    private static final int DATA_COUNT = 3;
 
     private final Container container;
     private final ContainerData data;
@@ -33,6 +33,7 @@ public class KilnMenu extends AbstractContainerMenu {
     /** 服务端打开界面时用：直接绑定窑炉核心的方块实体 */
     public KilnMenu(int id, Inventory playerInv, KilnCoreBlockEntity be) {
         this(id, playerInv, (Container) be, be.createData());
+        be.setOwner(playerInv.player);
     }
 
     /** 客户端用：服务器把方块坐标发过来，按坐标找到方块实体 */
@@ -120,6 +121,11 @@ public class KilnMenu extends AbstractContainerMenu {
 
     public int getCookTotal() {
         return KilnCoreBlockEntity.COOK_TOTAL;
+    }
+
+    /** 1 = 湿坯对应的白瓷器型还没研究解锁 */
+    public int getLockStatus() {
+        return data.get(2);
     }
 
     @Override

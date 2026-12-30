@@ -10,9 +10,12 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+
+import java.util.UUID;
 
 /**
  * 窑炉核心：带 4 个格子的容器（0 湿坯输入 / 1 燃料 / 2 成品 / 3 次品）。
@@ -35,6 +38,7 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
     private final NonNullList<ItemStack> items = NonNullList.withSize(SLOT_COUNT, ItemStack.EMPTY);
     private int burn = 0;
     private int progress = 0;
+    private UUID owner;
 
     public KilnCoreBlockEntity(BlockPos pos, BlockState state) {
         super(ModBlocks.KILN_CORE_BE.get(), pos, state);
@@ -42,36 +46,38 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
 
     /** 所有湿坯（不管什么器型） */
     public static boolean isWetBlank(ItemStack stack) {
-        return stack.is(ModItems.WET_PLATE_BLANK.get())
-                || stack.is(ModItems.WET_BOWL_BLANK.get())
-                || stack.is(ModItems.WET_CUP_BLANK.get())
-                || stack.is(ModItems.WET_VASE_BLANK.get())
-                || stack.is(ModItems.WET_DISH_BLANK.get())
-                || stack.is(ModItems.WET_TEAPOT_BLANK.get())
-                || stack.is(ModItems.WET_JAR_BLANK.get())
-                || stack.is(ModItems.WET_BOX_BLANK.get())
-                || stack.is(ModItems.WET_PILLOW_BLANK.get())
-                || stack.is(ModItems.WET_ZUN_BLANK.get())
-                || stack.is(ModItems.WET_CENSER_BLANK.get())
-                || stack.is(ModItems.WET_LAMP_BLANK.get())
-                || stack.is(ModItems.WET_VAT_BLANK.get());
+        return ModItems.wetBlankShape(stack) >= 0;
     }
 
     /** 湿坯烧好后对应的白瓷成品 */
     public static ItemStack firedResult(ItemStack blank) {
-        if (blank.is(ModItems.WET_BOWL_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_BOWL.get());
-        if (blank.is(ModItems.WET_CUP_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_CUP.get());
-        if (blank.is(ModItems.WET_VASE_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_VASE.get());
-        if (blank.is(ModItems.WET_DISH_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_DISH.get());
-        if (blank.is(ModItems.WET_TEAPOT_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_TEAPOT.get());
-        if (blank.is(ModItems.WET_JAR_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_JAR.get());
-        if (blank.is(ModItems.WET_BOX_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_BOX.get());
-        if (blank.is(ModItems.WET_PILLOW_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_PILLOW.get());
-        if (blank.is(ModItems.WET_ZUN_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_ZUN.get());
-        if (blank.is(ModItems.WET_CENSER_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_CENSER.get());
-        if (blank.is(ModItems.WET_LAMP_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_LAMP.get());
-        if (blank.is(ModItems.WET_VAT_BLANK.get())) return new ItemStack(ModItems.PORCELAIN_VAT.get());
-        return new ItemStack(ModItems.CERAMIC_PLATE.get());
+        int shape = ModItems.wetBlankShape(blank);
+        if (shape < 0) return new ItemStack(ModItems.CERAMIC_PLATE.get());
+        return new ItemStack(ModItems.whiteItem(shape).get());
+    }
+
+    /** 打开界面时记住是谁在用，用于按玩家研究进度判断配方是否解锁 */
+    public void setOwner(Player player) {
+        if (player == null) return;
+        if (!player.getUUID().equals(owner)) {
+            owner = player.getUUID();
+            setChanged();
+        }
+    }
+
+    public Player getOwnerPlayer() {
+        if (owner == null || !(level instanceof ServerLevel serverLevel)) return null;
+        return serverLevel.getPlayerByUUID(owner);
+    }
+
+    /** 0 = 无输入或配方已解锁；1 = 白瓷器型尚未研究解锁 */
+    public int getLockStatus() {
+        ItemStack input = items.get(SLOT_INPUT);
+        if (input.isEmpty()) return 0;
+        int shape = ModItems.wetBlankShape(input);
+        if (shape < 0) return 0;
+        if (ResearchData.isStarter(null, shape)) return 0;
+        return ResearchData.isUnlocked(getOwnerPlayer(), null, shape) ? 0 : 1;
     }
 
     /** 燃料的燃烧时长（tick），不认识的返回 0 */
@@ -96,9 +102,11 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         }
         boolean dirty = false;
 
-        // 没火了就从燃料格拿一个燃料
+        boolean locked = be.getLockStatus() == 1;
+
+        // 没火了就从燃料格拿一个燃料（配方未解锁时不点火、不耗燃料）
         ItemStack fuel = be.items.get(SLOT_FUEL);
-        if (be.burn <= 0) {
+        if (be.burn <= 0 && !locked) {
             int v = fuelValue(fuel);
             if (v > 0) {
                 fuel.shrink(1);
@@ -108,7 +116,7 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         }
 
         ItemStack input = be.items.get(SLOT_INPUT);
-        if (be.burn > 0 && !input.isEmpty()) {
+        if (be.burn > 0 && !input.isEmpty() && !locked) {
             if (be.progress < COOK_TOTAL) {
                 be.burn--;
                 be.progress++;
@@ -130,6 +138,7 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
 
     /** 烧完一片：掷骰子决定出成品还是次品，对应格子放得下才扣湿坯 */
     private boolean tryFinish(Level level) {
+        if (getLockStatus() != 0) return false;
         boolean bad = level.random.nextFloat() < DEFECT_RATE;
         ItemStack product = bad ? new ItemStack(ModItems.DEFECTIVE_PLATE.get()) : firedResult(items.get(SLOT_INPUT));
         int target = bad ? SLOT_BAD : SLOT_GOOD;
@@ -151,23 +160,25 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         return false;
     }
 
-    /** 给菜单用的同步数据：0 = 剩余燃料 tick，1 = 当前进度 0..COOK_TOTAL */
+    /** 给菜单用的同步数据：0 = 剩余燃料 tick，1 = 当前进度 0..COOK_TOTAL，2 = 未解锁状态 0/1 */
     public ContainerData createData() {
         return new ContainerData() {
             @Override
             public int getCount() {
-                return 2;
+                return 3;
             }
 
             @Override
             public int get(int index) {
-                return index == 0 ? burn : progress;
+                if (index == 0) return burn;
+                if (index == 1) return progress;
+                return getLockStatus();
             }
 
             @Override
             public void set(int index, int value) {
                 if (index == 0) burn = value;
-                else progress = value;
+                else if (index == 1) progress = value;
             }
         };
     }
@@ -242,6 +253,7 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         ContainerHelper.saveAllItems(tag, items, registries);
         tag.putInt("Burn", burn);
         tag.putInt("Progress", progress);
+        if (owner != null) tag.putString("Owner", owner.toString());
     }
 
     @Override
@@ -259,5 +271,7 @@ public class KilnCoreBlockEntity extends BlockEntity implements Container {
         }
         burn = tag.getInt("Burn");
         progress = tag.getInt("Progress");
+        owner = null;
+        if (tag.hasUUID("Owner")) owner = tag.getUUID("Owner");
     }
 }
