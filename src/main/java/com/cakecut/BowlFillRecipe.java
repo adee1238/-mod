@@ -34,6 +34,10 @@ public class BowlFillRecipe extends CustomRecipe {
                 || stack.is(Items.BEETROOT_SOUP) || stack.is(Items.SUSPICIOUS_STEW)) {
             return false;
         }
+        // 农夫乐事的瓶装饮品/蛋奶沙司更适合装进瓷杯，不往瓷碗里放
+        if (FarmerDelightCompat.isCupDrink(stack)) {
+            return false;
+        }
         return stack.get(DataComponents.FOOD) != null;
     }
 

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "flavor=0": {
+      "model": "cakecut:block/placed_cup_drink_milk_bottle"
+    },
+    "flavor=1": {
+      "model": "cakecut:block/placed_cup_drink_apple_cider"
+    },
+    "flavor=2": {
+      "model": "cakecut:block/placed_cup_drink_melon_juice"
+    },
+    "flavor=3": {
+      "model": "cakecut:block/placed_cup_drink_hot_cocoa"
+    },
+    "flavor=4": {
+      "model": "cakecut:block/placed_cup_drink_glow_berry_custard"
+    }
+  }
+}

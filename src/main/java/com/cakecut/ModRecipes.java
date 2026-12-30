@@ -16,6 +16,9 @@ public final class ModRecipes {
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<PlateFillRecipe>> PLATE_FILL =
             SERIALIZERS.register("plate_fill", () -> new SimpleCraftingRecipeSerializer<>(PlateFillRecipe::new));
 
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<CupFillRecipe>> CUP_FILL =
+            SERIALIZERS.register("cup_fill", () -> new SimpleCraftingRecipeSerializer<>(CupFillRecipe::new));
+
     private ModRecipes() {
     }
 }

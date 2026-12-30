@@ -92,6 +92,10 @@ public final class ModItems {
     public static final DeferredItem<Item> PORCELAIN_CUP_MILK = ITEMS.register("porcelain_cup_milk",
             () -> new CupDrinkItem(new Item.Properties().stacksTo(16), true, () -> ModBlocks.PLACED_CUP_MILK.get()));
 
+    /** 瓷杯装农夫乐事饮品：奶瓶/苹果酒/西瓜汁/热可可/发光浆果蛋奶沙司，喝完返还空瓷杯 */
+    public static final DeferredItem<CupWithDrinkItem> PORCELAIN_CUP_DRINK = ITEMS.register("porcelain_cup_drink",
+            () -> new CupWithDrinkItem(new Item.Properties().stacksTo(16)));
+
 
     /** ---- 古代窑炉：古代窑砖 / 古代窑炉核心 / 风箱 ---- */
     public static final DeferredItem<BlockItem> ANCIENT_KILN_BRICK = ITEMS.register("ancient_kiln_brick",

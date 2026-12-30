@@ -88,6 +88,12 @@ public final class ModBlocks {
                     Block.box(5.0, 0.0, 5.0, 11.0, 9.0, 11.0),
                     () -> ModItems.PORCELAIN_CUP_MILK.get()));
 
+    /** 摆在木板上的瓷杯（农夫乐事饮品），用 flavor 属性区分口味 */
+    public static final DeferredBlock<PlacedCupDrinkBlock> PLACED_CUP_DRINK = BLOCKS.register(
+            "placed_cup_drink",
+            () -> new PlacedCupDrinkBlock(
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.FLOWER_POT).noOcclusion().strength(0.2F)));
+
     public static final DeferredBlock<PlacedBowlWithFoodBlock> PLACED_BOWL_FOOD = BLOCKS.register(
             "placed_bowl_food",
             () -> new PlacedBowlWithFoodBlock(

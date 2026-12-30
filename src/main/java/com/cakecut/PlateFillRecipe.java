@@ -23,6 +23,10 @@ public class PlateFillRecipe extends CustomRecipe {
         if (stack.is(ModItems.PORCELAIN_PLATE_FOOD.get())) {
             return false;
         }
+        // 农夫乐事的汤、炖菜、米饭、面条、沙拉等碗装料理装瓷碗；瓶装饮品装瓷杯
+        if (FarmerDelightCompat.isBowlDish(stack) || FarmerDelightCompat.isCupDrink(stack)) {
+            return false;
+        }
         return BowlFillRecipe.isFillable(stack);
     }
 

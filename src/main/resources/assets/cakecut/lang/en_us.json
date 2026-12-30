@@ -145,5 +145,9 @@
   "gui.cakecut.ancient_kiln.status_burning": "Firing",
   "gui.cakecut.ancient_kiln.status_idle": "Ready (pump the bellows)",
   "gui.cakecut.ancient_kiln.status_low": "Too cool - pump the bellows",
-  "gui.cakecut.ancient_kiln.status_off": "Extinguished"
+  "gui.cakecut.ancient_kiln.status_off": "Extinguished",
+  "item.cakecut.porcelain_cup_drink": "Cup of Drink",
+  "item.cakecut.porcelain_cup_drink.named": "Porcelain Cup · %s",
+  "tooltip.cakecut.cup_drink": "Contains %s; returns the empty porcelain cup when drunk, keeping the original drink's nutrition and effects",
+  "block.cakecut.placed_cup_drink": "Placed Cup of Drink"
 }

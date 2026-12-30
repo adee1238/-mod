@@ -49,5 +49,16 @@ public class ClientSetup {
                 return renderer;
             }
         }, ModItems.PORCELAIN_PLATE_FOOD.get());
+        event.registerItem(new IClientItemExtensions() {
+            private CupWithDrinkRenderer renderer;
+
+            @Override
+            public BlockEntityWithoutLevelRenderer getCustomRenderer() {
+                if (renderer == null) {
+                    renderer = new CupWithDrinkRenderer();
+                }
+                return renderer;
+            }
+        }, ModItems.PORCELAIN_CUP_DRINK.get());
     }
 }

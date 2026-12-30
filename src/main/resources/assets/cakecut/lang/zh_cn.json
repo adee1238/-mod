@@ -145,5 +145,9 @@
   "gui.cakecut.ancient_kiln.status_burning": "燃烧中",
   "gui.cakecut.ancient_kiln.status_idle": "待烧制（需鼓风）",
   "gui.cakecut.ancient_kiln.status_low": "温度不足，需鼓风",
-  "gui.cakecut.ancient_kiln.status_off": "已熄灭"
+  "gui.cakecut.ancient_kiln.status_off": "已熄灭",
+  "item.cakecut.porcelain_cup_drink": "瓷杯装饮品",
+  "item.cakecut.porcelain_cup_drink.named": "瓷杯·%s",
+  "tooltip.cakecut.cup_drink": "里面装着 %s；喝完返还空瓷杯，并保留原饮品的饱食度和效果",
+  "block.cakecut.placed_cup_drink": "桌上的瓷杯饮品"
 }

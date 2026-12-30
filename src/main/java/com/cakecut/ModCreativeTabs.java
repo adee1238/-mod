@@ -23,6 +23,9 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.CERAMIC_PLATE.get());
                         output.accept(ModItems.PLATE_CAKE_SLICE.get());
                         output.accept(PlateFillRecipe.createFilledPlate(new ItemStack(net.minecraft.world.item.Items.COOKED_BEEF)));
+                        for (ItemStack plateDish : FarmerDelightCompat.creativePlateDishes()) {
+                            output.accept(plateDish);
+                        }
                         output.accept(ModItems.KILN_BRICK.get());
                         output.accept(ModItems.KILN_CORE.get());
                         output.accept(ModItems.PLATE_MOLD.get());
@@ -39,6 +42,9 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.PORCELAIN_CUP.get());
                         output.accept(ModItems.PORCELAIN_CUP_WATER.get());
                         output.accept(ModItems.PORCELAIN_CUP_MILK.get());
+                        for (ItemStack cupDrink : FarmerDelightCompat.creativeCupDrinks()) {
+                            output.accept(cupDrink);
+                        }
                         output.accept(ModItems.VASE_MOLD.get());
                         output.accept(ModItems.WET_VASE_BLANK.get());
                         output.accept(ModItems.PORCELAIN_VASE.get());
