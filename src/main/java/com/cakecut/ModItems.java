@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import java.util.ArrayList;
 import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 
 public final class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(CakeCutMod.MODID);
@@ -47,7 +48,7 @@ public final class ModItems {
 
     /** 湿瓷盘坯：放进窑炉烧成瓷盘 */
     public static final DeferredItem<Item> WET_PLATE_BLANK = ITEMS.register("wet_plate_blank",
-            () -> new Item(new Item.Properties()));
+            () -> new WetBlankItem(new Item.Properties()));
 
     /** 破损瓷片：烧窑烧坏的次品，不能用 */
     public static final DeferredItem<Item> DEFECTIVE_PLATE = ITEMS.register("defective_plate",
@@ -58,7 +59,7 @@ public final class ModItems {
     public static final DeferredItem<Item> BOWL_MOLD = ITEMS.register("bowl_mold",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> WET_BOWL_BLANK = ITEMS.register("wet_bowl_blank",
-            () -> new Item(new Item.Properties()));
+            () -> new WetBlankItem(new Item.Properties()));
     public static final DeferredItem<WoodPlaceableItem> PORCELAIN_BOWL = ITEMS.register("porcelain_bowl",
             () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_BOWL.get()));
 
@@ -66,7 +67,7 @@ public final class ModItems {
     public static final DeferredItem<Item> CUP_MOLD = ITEMS.register("cup_mold",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> WET_CUP_BLANK = ITEMS.register("wet_cup_blank",
-            () -> new Item(new Item.Properties()));
+            () -> new WetBlankItem(new Item.Properties()));
     public static final DeferredItem<PorcelainCupItem> PORCELAIN_CUP = ITEMS.register("porcelain_cup",
             () -> new PorcelainCupItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_CUP.get()));
 
@@ -74,7 +75,7 @@ public final class ModItems {
     public static final DeferredItem<Item> VASE_MOLD = ITEMS.register("vase_mold",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> WET_VASE_BLANK = ITEMS.register("wet_vase_blank",
-            () -> new Item(new Item.Properties()));
+            () -> new WetBlankItem(new Item.Properties()));
     public static final DeferredItem<WoodPlaceableItem> PORCELAIN_VASE = ITEMS.register("porcelain_vase",
             () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_VASE.get()));
 
@@ -104,6 +105,18 @@ public final class ModItems {
             () -> new BlockItem(ModBlocks.ANCIENT_KILN_CORE.get(), new Item.Properties()));
     public static final DeferredItem<BlockItem> BELLOWS = ITEMS.register("bellows",
             () -> new BlockItem(ModBlocks.BELLOWS.get(), new Item.Properties()));
+
+    /** ---- 特殊地形泥料：高岭土 / 红壤土 / 紫金土 ---- */
+    public static final Map<ClayKind, DeferredItem<ClayMaterialItem>> CLAY_BALLS = new EnumMap<>(ClayKind.class);
+    public static final Map<ClayKind, DeferredItem<ClayBlockItem>> CLAY_BLOCKS = new EnumMap<>(ClayKind.class);
+    static {
+        for (ClayKind kind : ClayKind.values()) {
+            CLAY_BALLS.put(kind, ITEMS.register(kind.ballId(),
+                    () -> new ClayMaterialItem(new Item.Properties(), kind)));
+            CLAY_BLOCKS.put(kind, ITEMS.register(kind.blockId(),
+                    () -> new ClayBlockItem(ModBlocks.rawClay(kind).get(), new Item.Properties(), kind)));
+        }
+    }
 
     /** ---- 古代彩瓷：12 瓷种 × 4 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
     public static final EnumMap<PorcelainType, DeferredItem<Item>> SHARDS = new EnumMap<>(PorcelainType.class);

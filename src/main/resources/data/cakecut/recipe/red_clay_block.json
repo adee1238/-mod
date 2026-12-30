@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "cakecut:red_clay_ball"
+    },
+    {
+      "item": "cakecut:red_clay_ball"
+    },
+    {
+      "item": "cakecut:red_clay_ball"
+    },
+    {
+      "item": "cakecut:red_clay_ball"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "cakecut:red_clay"
+  }
+}

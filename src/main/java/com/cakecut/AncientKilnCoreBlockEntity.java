@@ -89,7 +89,7 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         ItemStack input = be.items.get(SLOT_INPUT);
         ItemStack glaze = be.items.get(SLOT_GLAZE);
         PorcelainType glazeT = glazeType(glaze);
-        boolean canFire = be.heat >= MIN_HEAT_TO_FIRE && !input.isEmpty() && glazeT != null && be.canAcceptResult(level, input, glazeT);
+        boolean canFire = be.heat >= MIN_HEAT_TO_FIRE && !input.isEmpty() && glazeT != null && be.canAcceptResult(input, glazeT);
 
         if (be.heat > 0) {
             be.heat--;
@@ -114,25 +114,50 @@ public class AncientKilnCoreBlockEntity extends BlockEntity implements Container
         if (dirty) be.setChanged();
     }
 
-    private boolean canAcceptResult(Level level, ItemStack input, PorcelainType glazeT) {
-        boolean bad = level.random.nextFloat() < DEFECT_RATE;
-        ItemStack product = bad
+    /** 湿坯的泥料 + 釉料决定次品率：普通黏土 15%，特殊泥料契合 0%，不契合 30% */
+    public static float defectRate(ItemStack blank, PorcelainType glazeT) {
+        ClayKind kind = ClayKind.fromStack(blank);
+        return kind == null ? DEFECT_RATE : kind.defectRate(glazeT);
+    }
+
+    private static ItemStack productFor(ItemStack input, PorcelainType glazeT, boolean bad) {
+        return bad
                 ? new ItemStack(ModItems.SHARDS.get(glazeT).get())
                 : new ItemStack(ModItems.coloredItem(glazeT, blankShape(input)).get());
-        int slot = bad ? SLOT_BAD : SLOT_GOOD;
+    }
+
+    private boolean canInsert(int slot, ItemStack product) {
         ItemStack cur = items.get(slot);
         return cur.isEmpty() || (ItemStack.isSameItemSameComponents(cur, product) && cur.getCount() < cur.getMaxStackSize());
     }
 
-    private void finish(Level level, ItemStack input, ItemStack glaze, PorcelainType glazeT) {
-        boolean bad = level.random.nextFloat() < DEFECT_RATE;
-        ItemStack product = bad
-                ? new ItemStack(ModItems.SHARDS.get(glazeT).get())
-                : new ItemStack(ModItems.coloredItem(glazeT, blankShape(input)).get());
-        int slot = bad ? SLOT_BAD : SLOT_GOOD;
+    private boolean canAcceptResult(ItemStack input, PorcelainType glazeT) {
+        if (canInsert(SLOT_GOOD, productFor(input, glazeT, false))) {
+            return true;
+        }
+        float rate = defectRate(input, glazeT);
+        return rate > 0.0F && canInsert(SLOT_BAD, productFor(input, glazeT, true));
+    }
+
+    private boolean insertInto(int slot, ItemStack product) {
         ItemStack cur = items.get(slot);
-        if (cur.isEmpty()) items.set(slot, product);
-        else cur.grow(1);
+        if (cur.isEmpty()) {
+            items.set(slot, product.copy());
+            return true;
+        }
+        if (ItemStack.isSameItemSameComponents(cur, product) && cur.getCount() < cur.getMaxStackSize()) {
+            cur.grow(1);
+            return true;
+        }
+        return false;
+    }
+
+    private void finish(Level level, ItemStack input, ItemStack glaze, PorcelainType glazeT) {
+        float rate = defectRate(input, glazeT);
+        boolean bad = rate > 0.0F && level.random.nextFloat() < rate;
+        ItemStack product = productFor(input, glazeT, bad);
+        int slot = bad ? SLOT_BAD : SLOT_GOOD;
+        if (!insertInto(slot, product)) return;
         input.shrink(1);
         glaze.shrink(1);
     }

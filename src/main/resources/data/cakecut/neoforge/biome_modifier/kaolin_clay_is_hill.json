@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_hill",
+  "features": [
+    "cakecut:kaolin_clay"
+  ],
+  "step": "local_modifications"
+}

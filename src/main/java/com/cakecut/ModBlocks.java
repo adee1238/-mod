@@ -12,7 +12,9 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.List;
+import java.util.Map;
 
 public final class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(CakeCutMod.MODID);
@@ -149,6 +151,21 @@ public final class ModBlocks {
         } else {
             BELLOWS_BE = null;
         }
+    }
+
+    /** ---- 特殊地形黏土块：高岭土（高山/丘陵）、红壤土（恶地/热带草原）、紫金土（沼泽/黑森林） ---- */
+    public static final Map<ClayKind, DeferredBlock<RawClayBlock>> RAW_CLAY = new EnumMap<>(ClayKind.class);
+    static {
+        for (ClayKind kind : ClayKind.values()) {
+            RAW_CLAY.put(kind, BLOCKS.register(kind.blockId(),
+                    () -> new RawClayBlock(
+                            BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY).strength(0.6F),
+                            () -> ModItems.CLAY_BALLS.get(kind).get())));
+        }
+    }
+
+    public static DeferredBlock<RawClayBlock> rawClay(ClayKind kind) {
+        return RAW_CLAY.get(kind);
     }
 
     /** ---- 彩瓷摆放方块：盘/碗/杯/瓶各一个，用 type 区分 12 瓷种 ---- */

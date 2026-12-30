@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:dark_forest",
+  "features": [
+    "cakecut:zijin_clay"
+  ],
+  "step": "local_modifications"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_badlands",
+  "features": [
+    "cakecut:red_clay"
+  ],
+  "step": "local_modifications"
+}

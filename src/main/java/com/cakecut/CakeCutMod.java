@@ -23,6 +23,7 @@ public class CakeCutMod {
         ModMenus.MENUS.register(modEventBus);
         ModComponents.DATA_COMPONENTS.register(modEventBus);
         ModRecipes.SERIALIZERS.register(modEventBus);
+        ModFeatures.FEATURES.register(modEventBus);
         ModCreativeTabs.TABS.register(modEventBus);
         LOGGER.info("[蛋糕切片] 模组已加载（机械动力兼容：{}；农夫乐事兼容：{}）",
                 ModList.get().isLoaded("create") ? "已启用，风箱可接传动轴" : "未安装机械动力，使用普通风箱",

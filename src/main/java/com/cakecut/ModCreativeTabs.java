@@ -28,6 +28,10 @@ public final class ModCreativeTabs {
                         }
                         output.accept(ModItems.KILN_BRICK.get());
                         output.accept(ModItems.KILN_CORE.get());
+                        for (ClayKind kind : ClayKind.values()) {
+                            output.accept(ModItems.CLAY_BLOCKS.get(kind).get());
+                            output.accept(ModItems.CLAY_BALLS.get(kind).get());
+                        }
                         output.accept(ModItems.PLATE_MOLD.get());
                         output.accept(ModItems.WET_PLATE_BLANK.get());
                         output.accept(ModItems.DEFECTIVE_PLATE.get());
@@ -48,6 +52,11 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.VASE_MOLD.get());
                         output.accept(ModItems.WET_VASE_BLANK.get());
                         output.accept(ModItems.PORCELAIN_VASE.get());
+                        for (ClayKind kind : ClayKind.values()) {
+                            ItemStack sample = new ItemStack(ModItems.WET_BOWL_BLANK.get());
+                            sample.set(ModComponents.CLAY_KIND.get(), kind.getId());
+                            output.accept(sample);
+                        }
                         output.accept(ModItems.ANCIENT_KILN_BRICK.get());
                         output.accept(ModItems.ANCIENT_KILN_CORE.get());
                         output.accept(ModItems.BELLOWS.get());

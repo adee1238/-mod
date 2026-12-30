@@ -5,6 +5,7 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.item.ItemStack;
 
 /** 古代窑炉界面：白瓷窑同款布局，火焰亮度代表炉温 */
 public class AncientKilnScreen extends AbstractContainerScreen<AncientKilnMenu> {
@@ -63,14 +64,14 @@ public class AncientKilnScreen extends AbstractContainerScreen<AncientKilnMenu> 
         int titleW = this.font.width(this.title);
         gg.drawString(this.font, this.title, (this.imageWidth - titleW) / 2, 6, TEXT_COLOR, false);
 
-        Component input = Component.translatable("gui.cakecut.ancient_kiln.input");
-        Component glaze = Component.translatable("gui.cakecut.ancient_kiln.glaze");
+        Component inputLabel = Component.translatable("gui.cakecut.ancient_kiln.input");
+        Component glazeLabel = Component.translatable("gui.cakecut.ancient_kiln.glaze");
         Component good = Component.translatable("gui.cakecut.kiln.good");
         Component bad = Component.translatable("gui.cakecut.ancient_kiln.bad");
-        gg.drawCenteredString(this.font, input, 26, 12, TEXT_COLOR);
+        gg.drawCenteredString(this.font, inputLabel, 26, 12, TEXT_COLOR);
         gg.drawCenteredString(this.font, good, 108, 12, TEXT_COLOR);
         gg.drawCenteredString(this.font, bad, 142, 12, TEXT_COLOR);
-        gg.drawCenteredString(this.font, glaze, 26, 44, TEXT_COLOR);
+        gg.drawCenteredString(this.font, glazeLabel, 26, 44, TEXT_COLOR);
         int heat = this.menu.getHeat();
         gg.drawString(this.font, Component.translatable("gui.cakecut.ancient_kiln.heat", heat), 58, 44,
                 heat >= AncientKilnCoreBlockEntity.MIN_HEAT_TO_FIRE ? 0x9A3412 : TEXT_COLOR, false);
@@ -90,6 +91,19 @@ public class AncientKilnScreen extends AbstractContainerScreen<AncientKilnMenu> 
             statusColor = 0x166534;
         }
         gg.drawString(this.font, Component.translatable("gui.cakecut.ancient_kiln.status", status), 58, 70, statusColor, false);
+
+        // 特殊泥料 + 釉料契合提示
+        ItemStack inputStack = this.menu.getSlot(AncientKilnMenu.SLOT_INPUT).getItem();
+        ItemStack glazeStack = this.menu.getSlot(AncientKilnMenu.SLOT_GLAZE).getItem();
+        ClayKind clay = ClayKind.fromStack(inputStack);
+        PorcelainType glazeType = AncientKilnCoreBlockEntity.glazeType(glazeStack);
+        if (clay != null && glazeType != null) {
+            boolean match = clay.isCompatible(glazeType);
+            Component clayStatus = match
+                    ? Component.translatable("gui.cakecut.ancient_kiln.clay_match", clay.displayName())
+                    : Component.translatable("gui.cakecut.ancient_kiln.clay_mismatch", clay.displayName(), 30);
+            gg.drawCenteredString(this.font, clayStatus, this.imageWidth / 2, 80, match ? 0x166534 : 0xB45309);
+        }
 
         gg.drawString(this.font, this.playerInventoryTitle, this.inventoryLabelX, this.inventoryLabelY, TEXT_COLOR, false);
     }

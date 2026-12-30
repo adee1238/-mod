@@ -1,0 +1,9 @@
+{
+  "type": "cakecut:clay_deposit",
+  "config": {
+    "block": {
+      "Name": "cakecut:kaolin_clay"
+    },
+    "radius": 3
+  }
+}

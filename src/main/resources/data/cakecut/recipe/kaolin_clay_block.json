@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "cakecut:kaolin_clay_ball"
+    },
+    {
+      "item": "cakecut:kaolin_clay_ball"
+    },
+    {
+      "item": "cakecut:kaolin_clay_ball"
+    },
+    {
+      "item": "cakecut:kaolin_clay_ball"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "cakecut:kaolin_clay"
+  }
+}
