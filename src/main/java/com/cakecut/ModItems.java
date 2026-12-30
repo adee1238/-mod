@@ -1,0 +1,131 @@
+package com.cakecut;
+
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+import java.util.ArrayList;
+import java.util.EnumMap;
+import java.util.List;
+
+public final class ModItems {
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(CakeCutMod.MODID);
+
+    /** 和原版蛋糕每一口相同的饱食度：2 点饥饿、0.4 饱和度 */
+    public static final FoodProperties CAKE_SLICE_FOOD = new FoodProperties.Builder()
+            .nutrition(2)
+            .saturationModifier(0.4F)
+            .build();
+
+    /** 蛋糕刀：右键放置的蛋糕可以切下一片 */
+    public static final DeferredItem<CakeKnifeItem> CAKE_KNIFE = ITEMS.register("cake_knife",
+            () -> new CakeKnifeItem(new Item.Properties().attributes(CakeKnifeItem.createAttributes()).stacksTo(1)));
+
+    /** 蛋糕切片：直接吃的食物，可堆叠 16 */
+    public static final DeferredItem<Item> CAKE_SLICE = ITEMS.register("cake_slice",
+            () -> new Item(new Item.Properties().food(CAKE_SLICE_FOOD).stacksTo(16)));
+
+    /** 瓷盘：能把蛋糕切片摆上去装盘，也可以对木板顶面右键空盘摆上桌 */
+    public static final DeferredItem<WoodPlaceableItem> CERAMIC_PLATE = ITEMS.register("ceramic_plate",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_PLATE.get()));
+
+    /** 盘装蛋糕切片：吃完返还瓷盘 */
+    public static final DeferredItem<PlateCakeSliceItem> PLATE_CAKE_SLICE = ITEMS.register("plate_cake_slice",
+            () -> new PlateCakeSliceItem(new Item.Properties().food(CAKE_SLICE_FOOD).stacksTo(16)));
+
+    /** 窑砖 / 窑炉核心 的方块物品 */
+    public static final DeferredItem<BlockItem> KILN_BRICK = ITEMS.register("kiln_brick",
+            () -> new BlockItem(ModBlocks.KILN_BRICK.get(), new Item.Properties()));
+    public static final DeferredItem<BlockItem> KILN_CORE = ITEMS.register("kiln_core",
+            () -> new BlockItem(ModBlocks.KILN_CORE.get(), new Item.Properties()));
+
+    /** 瓷盘模具：和黏土球一起压出湿坯 */
+    public static final DeferredItem<Item> PLATE_MOLD = ITEMS.register("plate_mold",
+            () -> new Item(new Item.Properties()));
+
+    /** 湿瓷盘坯：放进窑炉烧成瓷盘 */
+    public static final DeferredItem<Item> WET_PLATE_BLANK = ITEMS.register("wet_plate_blank",
+            () -> new Item(new Item.Properties()));
+
+    /** 破损瓷片：烧窑烧坏的次品，不能用 */
+    public static final DeferredItem<Item> DEFECTIVE_PLATE = ITEMS.register("defective_plate",
+            () -> new Item(new Item.Properties()));
+
+
+    /** ---- 新器型：瓷碗 ---- */
+    public static final DeferredItem<Item> BOWL_MOLD = ITEMS.register("bowl_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_BOWL_BLANK = ITEMS.register("wet_bowl_blank",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_BOWL = ITEMS.register("porcelain_bowl",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_BOWL.get()));
+
+    /** ---- 新器型：瓷杯 ---- */
+    public static final DeferredItem<Item> CUP_MOLD = ITEMS.register("cup_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_CUP_BLANK = ITEMS.register("wet_cup_blank",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<PorcelainCupItem> PORCELAIN_CUP = ITEMS.register("porcelain_cup",
+            () -> new PorcelainCupItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_CUP.get()));
+
+    /** ---- 新器型：瓷瓶 ---- */
+    public static final DeferredItem<Item> VASE_MOLD = ITEMS.register("vase_mold",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> WET_VASE_BLANK = ITEMS.register("wet_vase_blank",
+            () -> new Item(new Item.Properties()));
+    public static final DeferredItem<WoodPlaceableItem> PORCELAIN_VASE = ITEMS.register("porcelain_vase",
+            () -> new WoodPlaceableItem(new Item.Properties(), () -> ModBlocks.PLACED_PORCELAIN_VASE.get()));
+
+    /** 瓷盘装食物：原版食物放到瓷盘上，吃完返还空瓷盘 */
+    public static final DeferredItem<Item> PORCELAIN_PLATE_FOOD = ITEMS.register("porcelain_plate_food",
+            () -> new PlateWithFoodItem(new Item.Properties().stacksTo(1)));
+
+    /** 瓷碗装食物：原版食物放进瓷碗，吃完返还空瓷碗 */
+    public static final DeferredItem<Item> PORCELAIN_BOWL_FOOD = ITEMS.register("porcelain_bowl_food",
+            () -> new BowlWithFoodItem(new Item.Properties().stacksTo(1)));
+
+    /** 瓷杯装水 / 装牛奶 */
+    public static final DeferredItem<Item> PORCELAIN_CUP_WATER = ITEMS.register("porcelain_cup_water",
+            () -> new CupDrinkItem(new Item.Properties().stacksTo(16), false, () -> ModBlocks.PLACED_CUP_WATER.get()));
+    public static final DeferredItem<Item> PORCELAIN_CUP_MILK = ITEMS.register("porcelain_cup_milk",
+            () -> new CupDrinkItem(new Item.Properties().stacksTo(16), true, () -> ModBlocks.PLACED_CUP_MILK.get()));
+
+
+    /** ---- 古代窑炉：古代窑砖 / 古代窑炉核心 / 风箱 ---- */
+    public static final DeferredItem<BlockItem> ANCIENT_KILN_BRICK = ITEMS.register("ancient_kiln_brick",
+            () -> new BlockItem(ModBlocks.ANCIENT_KILN_BRICK.get(), new Item.Properties()));
+    public static final DeferredItem<BlockItem> ANCIENT_KILN_CORE = ITEMS.register("ancient_kiln_core",
+            () -> new BlockItem(ModBlocks.ANCIENT_KILN_CORE.get(), new Item.Properties()));
+    public static final DeferredItem<BlockItem> BELLOWS = ITEMS.register("bellows",
+            () -> new BlockItem(ModBlocks.BELLOWS.get(), new Item.Properties()));
+
+    /** ---- 古代彩瓷：12 瓷种 × 4 器型 + 各瓷种釉料 + 各瓷种残片 ---- */
+    public static final EnumMap<PorcelainType, DeferredItem<Item>> SHARDS = new EnumMap<>(PorcelainType.class);
+    public static final EnumMap<PorcelainType, DeferredItem<Item>> GLAZES = new EnumMap<>(PorcelainType.class);
+    public static final List<EnumMap<PorcelainType, DeferredItem<Item>>> COLORED = new ArrayList<>();
+
+    static {
+        for (int shape = 0; shape < PorcelainType.SHAPE_IDS.length; shape++) {
+            EnumMap<PorcelainType, DeferredItem<Item>> map = new EnumMap<>(PorcelainType.class);
+            final int sh = shape;
+            for (PorcelainType t : PorcelainType.values()) {
+                map.put(t, ITEMS.register(t.itemId(sh),
+                        () -> new ColoredPorcelainItem(new Item.Properties(), t, sh)));
+            }
+            COLORED.add(map);
+        }
+        for (PorcelainType t : PorcelainType.values()) {
+            SHARDS.put(t, ITEMS.register(t.shardId(), () -> new Item(new Item.Properties())));
+            GLAZES.put(t, ITEMS.register(t.glazeId(), () -> new Item(new Item.Properties())));
+        }
+    }
+
+    public static DeferredItem<Item> coloredItem(PorcelainType type, int shape) {
+        return COLORED.get(shape).get(type);
+    }
+
+    private ModItems() {
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "cakecut:block/kiln_core"
+    },
+    "lit=true": {
+      "model": "cakecut:block/kiln_core_lit"
+    }
+  }
+}

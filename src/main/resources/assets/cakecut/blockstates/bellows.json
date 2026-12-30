@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cakecut:block/bellows"
+    },
+    "facing=east": {
+      "model": "cakecut:block/bellows",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cakecut:block/bellows",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cakecut:block/bellows",
+      "y": 270
+    }
+  }
+}

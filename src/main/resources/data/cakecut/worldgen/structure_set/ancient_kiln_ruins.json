@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 9081234,
+    "separation": 28,
+    "spacing": 56
+  },
+  "structures": [
+    {
+      "structure": "cakecut:ancient_kiln_ruin",
+      "weight": 1
+    }
+  ]
+}

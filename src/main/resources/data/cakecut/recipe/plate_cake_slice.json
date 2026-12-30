@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "cakecut:cake_slice" },
+    { "item": "cakecut:ceramic_plate" }
+  ],
+  "result": { "id": "cakecut:plate_cake_slice", "count": 1 }
+}

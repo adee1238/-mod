@@ -1,0 +1,61 @@
+package com.cakecut;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public final class ModCreativeTabs {
+    public static final DeferredRegister<CreativeModeTab> TABS =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, CakeCutMod.MODID);
+
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CAKECUT_TAB = TABS.register("cakecut",
+            () -> CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.cakecut"))
+                    .withTabsBefore(CreativeModeTabs.FOOD_AND_DRINKS)
+                    .icon(() -> new ItemStack(ModItems.PLATE_CAKE_SLICE.get()))
+                    .displayItems((parameters, output) -> {
+                        output.accept(ModItems.CAKE_KNIFE.get());
+                        output.accept(ModItems.CAKE_SLICE.get());
+                        output.accept(ModItems.CERAMIC_PLATE.get());
+                        output.accept(ModItems.PLATE_CAKE_SLICE.get());
+                        output.accept(PlateFillRecipe.createFilledPlate(new ItemStack(net.minecraft.world.item.Items.COOKED_BEEF)));
+                        output.accept(ModItems.KILN_BRICK.get());
+                        output.accept(ModItems.KILN_CORE.get());
+                        output.accept(ModItems.PLATE_MOLD.get());
+                        output.accept(ModItems.WET_PLATE_BLANK.get());
+                        output.accept(ModItems.DEFECTIVE_PLATE.get());
+                        output.accept(ModItems.BOWL_MOLD.get());
+                        output.accept(ModItems.WET_BOWL_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_BOWL.get());
+                        output.accept(ModItems.CUP_MOLD.get());
+                        output.accept(ModItems.WET_CUP_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_CUP.get());
+                        output.accept(ModItems.PORCELAIN_CUP_WATER.get());
+                        output.accept(ModItems.PORCELAIN_CUP_MILK.get());
+                        output.accept(ModItems.VASE_MOLD.get());
+                        output.accept(ModItems.WET_VASE_BLANK.get());
+                        output.accept(ModItems.PORCELAIN_VASE.get());
+                        output.accept(ModItems.ANCIENT_KILN_BRICK.get());
+                        output.accept(ModItems.ANCIENT_KILN_CORE.get());
+                        output.accept(ModItems.BELLOWS.get());
+                        for (PorcelainType t : PorcelainType.values()) {
+                            output.accept(ModItems.GLAZES.get(t).get());
+                        }
+                        for (PorcelainType t : PorcelainType.values()) {
+                            output.accept(ModItems.SHARDS.get(t).get());
+                        }
+                        for (int sh = 0; sh < PorcelainType.SHAPE_IDS.length; sh++) {
+                            for (PorcelainType t : PorcelainType.values()) {
+                                output.accept(ModItems.coloredItem(t, sh).get());
+                            }
+                        }
+                    })
+                    .build());
+
+    private ModCreativeTabs() {
+    }
+}

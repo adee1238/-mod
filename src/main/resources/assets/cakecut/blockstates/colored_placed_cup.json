@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "type=0": {
+      "model": "cakecut:block/colored_placed_cup_celadon"
+    },
+    "type=1": {
+      "model": "cakecut:block/colored_placed_cup_ru"
+    },
+    "type=2": {
+      "model": "cakecut:block/colored_placed_cup_ge"
+    },
+    "type=3": {
+      "model": "cakecut:block/colored_placed_cup_jun"
+    },
+    "type=4": {
+      "model": "cakecut:block/colored_placed_cup_jian"
+    },
+    "type=5": {
+      "model": "cakecut:block/colored_placed_cup_blue_white"
+    },
+    "type=6": {
+      "model": "cakecut:block/colored_placed_cup_underglaze_red"
+    },
+    "type=7": {
+      "model": "cakecut:block/colored_placed_cup_famille"
+    },
+    "type=8": {
+      "model": "cakecut:block/colored_placed_cup_sancai"
+    },
+    "type=9": {
+      "model": "cakecut:block/colored_placed_cup_jilan"
+    },
+    "type=10": {
+      "model": "cakecut:block/colored_placed_cup_yellow_glaze"
+    },
+    "type=11": {
+      "model": "cakecut:block/colored_placed_cup_jihong"
+    }
+  }
+}

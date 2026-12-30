@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "flowered=false": {
+      "model": "cakecut:block/placed_porcelain_vase"
+    },
+    "flowered=true": {
+      "model": "cakecut:block/placed_porcelain_vase"
+    }
+  }
+}

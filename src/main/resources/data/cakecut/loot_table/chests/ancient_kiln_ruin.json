@@ -1,0 +1,153 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 8
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_shard",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_shard",
+          "weight": 10
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:celadon_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ru_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ge_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jun_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jian_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:blue_white_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:underglaze_red_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:famille_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:sancai_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jilan_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:yellow_glaze_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:jihong_glaze",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:ancient_kiln_brick",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:item",
+          "name": "cakecut:bellows",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}
