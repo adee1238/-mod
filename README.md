@@ -1,25 +1,42 @@
+# 蛋糕切片（CakeCut）
 
-Installation information
-=======
+Minecraft Java 1.21.1 · NeoForge 21.1.235
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+一个偏生存向的陶瓷与饮食模组：可以把原版蛋糕切片装盘分着吃，烧制白瓷和 12 种彩瓷，搭建古代窑炉，也能把食物装进瓷碗、摆在木板上做装饰。
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## 主要玩法
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+- **蛋糕切片**：用蛋糕刀把放置的蛋糕切成片，切片可装进瓷盘，吃完返还盘子。
+- **白瓷窑与彩瓷**：制作模具、湿坯，入窑烧成白瓷盘/碗/杯/瓶；用 12 种釉料烧出不同彩瓷，烧制有概率得到对应残片。
+- **古代窑炉**：在平原、草甸、樱花林、沙漠等开阔地表群系生成的遗迹；用古代窑砖搭 3×3×3 窑炉，把中间层侧墙的一块砖换成风箱，可以手动鼓风升温。
+- **瓷碗装食物**：空瓷碗 + 任意食物（带食物属性的物品）可以做成“瓷碗·食物名”，吃法/效果沿用原食物，吃完返还空瓷碗；也能摆在木板上展示。
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## 可选联动
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+### 机械动力（Create）
+
+安装适配 1.21.1 NeoForge 的 Create 6.x 后，风箱可以接 Create 传动轴，转速 ≥ 1 RPM 且不过载时每转一圈自动鼓风一次（+220 炉温）。没装 Create 时风箱仍是普通手动鼓风方块。
+
+### 农夫乐事（Farmer's Delight）
+
+安装适配 1.21.1 NeoForge 的 Farmer's Delight 后，可以直接把它的米饭料理装进瓷碗：
+
+- 普通米饭 `farmersdelight:cooked_rice`（纯米饭，只放稻米煮成）
+- 炒饭 `farmersdelight:fried_rice`
+- 蘑菇饭 `farmersdelight:mushroom_rice`
+
+合成：空瓷碗 + 上述任意一碗米饭（无序合成）→ 瓷碗装对应米饭，原木碗返还。没装农夫乐事时不加载任何兼容类，不影响正常启动。
+
+## 构建
+
+需要 JDK 21 和 Gradle Wrapper：
+
+```bash
+./gradlew build
+```
+
+构建产物位于 `build/libs/cakecut-<version>.jar`。Create 和 Farmer's Delight 均作为可选运行期联动，不会被打进本模组 jar。
+
+## 许可证
+
+All Rights Reserved

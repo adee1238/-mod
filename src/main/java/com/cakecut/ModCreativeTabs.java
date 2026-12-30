@@ -31,6 +31,9 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.BOWL_MOLD.get());
                         output.accept(ModItems.WET_BOWL_BLANK.get());
                         output.accept(ModItems.PORCELAIN_BOWL.get());
+                        for (ItemStack riceBowl : FarmerDelightCompat.creativeRiceBowls()) {
+                            output.accept(riceBowl);
+                        }
                         output.accept(ModItems.CUP_MOLD.get());
                         output.accept(ModItems.WET_CUP_BLANK.get());
                         output.accept(ModItems.PORCELAIN_CUP.get());

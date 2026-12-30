@@ -96,6 +96,14 @@ description='''
     ordering="AFTER"
     side="BOTH"
 
+# 农夫乐事（Farmer's Delight）是可选联动：装了可把它的米饭/炒饭/蘑菇饭装进瓷碗，没装照常运行
+[[dependencies.${mod_id}]]
+    modId="farmersdelight"
+    type="optional"
+    versionRange="[1.2.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares
 # that your mod requires GL version 3.2 or higher. Other features will be added. They are side aware so declaring this won't
 # stop your mod loading on the server for example.

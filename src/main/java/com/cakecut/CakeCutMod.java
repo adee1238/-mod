@@ -24,7 +24,8 @@ public class CakeCutMod {
         ModComponents.DATA_COMPONENTS.register(modEventBus);
         ModRecipes.SERIALIZERS.register(modEventBus);
         ModCreativeTabs.TABS.register(modEventBus);
-        LOGGER.info("[蛋糕切片] 模组已加载（机械动力兼容：{}）",
-                ModList.get().isLoaded("create") ? "已启用，风箱可接传动轴" : "未安装机械动力，使用普通风箱");
+        LOGGER.info("[蛋糕切片] 模组已加载（机械动力兼容：{}；农夫乐事兼容：{}）",
+                ModList.get().isLoaded("create") ? "已启用，风箱可接传动轴" : "未安装机械动力，使用普通风箱",
+                FarmerDelightCompat.isLoaded() ? "已启用，瓷碗可装米饭/炒饭/蘑菇饭并返还木碗" : "未安装农夫乐事");
     }
 }

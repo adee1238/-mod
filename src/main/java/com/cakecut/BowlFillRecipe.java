@@ -24,7 +24,7 @@ public class BowlFillRecipe extends CustomRecipe {
 
     /** 能不能装进瓷碗：有食物属性、不是汤煲类、不是已经装好的瓷碗 */
     public static boolean isFillable(ItemStack stack) {
-        if (stack.isEmpty() || stack.getCount() != 1) {
+        if (stack.isEmpty()) {
             return false;
         }
         if (stack.is(ModItems.PORCELAIN_BOWL_FOOD.get())) {
